@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shelton's Lawn Care LLC — Lawn, Tree & Landscaping Work in Lake Wales, FL</title>
+<meta name="description" content="Lawn maintenance, tree work, brush clearing and debris cleanup in Lake Wales and east Polk County, Florida. Rated 4.8 on Google. Call for a free estimate.">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{--ink:#12211a;--muted:#5b6b62;--green:#123b2a;--green2:#1d5c40;--sand:#f6f3ec;--line:#e3ded2}
+*{box-sizing:border-box}
+body{margin:0;font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:#fff}
+h1,h2,h3{margin:0 0 .5em;line-height:1.15;letter-spacing:-.02em}
+h1{font-size:clamp(2rem,5vw,3.4rem);font-weight:800}
+h2{font-size:clamp(1.5rem,3vw,2.1rem);font-weight:750}
+p{margin:0 0 1em}
+a{color:inherit}
+.wrap{width:min(1120px,92vw);margin:0 auto}
+.eyebrow{text-transform:uppercase;letter-spacing:.14em;font-size:.76rem;font-weight:700;color:#9ae6b4}
+header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 0}
+.brand{font-weight:800;font-size:1.05rem;letter-spacing:-.01em}
+.brand span{display:block;font-weight:500;font-size:.74rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:13px 20px;border-radius:10px;text-decoration:none;font-weight:700;font-size:.95rem;border:2px solid transparent;transition:transform .12s ease}
+.btn:active{transform:translateY(1px)}
+.btn-main{background:var(--green);color:#fff}
+.btn-ghost{border-color:rgba(255,255,255,.7);color:#fff}
+.btn-outline{border-color:var(--green);color:var(--green);background:#fff}
+.hero{position:relative;color:#fff;background:#12211a}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 55%;opacity:.55}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,rgba(10,26,19,.92) 0%,rgba(10,26,19,.55) 55%,rgba(10,26,19,.2) 100%)}
+.hero .inner{position:relative;z-index:2;padding:clamp(56px,9vw,110px) 0}
+.hero p.lead{font-size:clamp(1.02rem,1.6vw,1.2rem);max-width:34em;color:#e7efe9}
+.rating{display:inline-flex;align-items:center;gap:10px;background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.25);padding:8px 14px;border-radius:999px;font-size:.88rem;margin-bottom:22px}
+.stars{color:#ffd166;letter-spacing:2px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+section{padding:clamp(48px,7vw,84px) 0}
+.band{background:var(--sand)}
+.grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
+.card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:24px}
+.card h3{font-size:1.06rem}
+.card p{margin:0;color:var(--muted);font-size:.95rem}
+.tick{width:34px;height:34px;border-radius:9px;background:#e6f6ea;color:var(--green);display:flex;align-items:center;justify-content:center;margin-bottom:14px}
+.two{display:grid;gap:34px;grid-template-columns:1.05fr .95fr;align-items:center}
+@media(max-width:820px){.two{grid-template-columns:1fr}}
+.shot{width:100%;border-radius:16px;display:block;aspect-ratio:4/3;object-fit:cover}
+ul.checks{list-style:none;padding:0;margin:0}
+ul.checks li{padding-left:30px;position:relative;margin-bottom:12px;color:#33443a}
+ul.checks li:before{content:"";position:absolute;left:0;top:7px;width:16px;height:16px;border-radius:50%;background:var(--green);box-shadow:inset 0 0 0 4px #fff}
+ul.checks li:after{content:"";position:absolute;left:5px;top:12px;width:6px;height:3px;border-left:2px solid #fff;border-bottom:2px solid #fff;transform:rotate(-45deg)}
+blockquote{margin:0;background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px}
+blockquote p{font-size:.97rem;color:#2c3d34}
+.who{font-size:.85rem;color:var(--muted);font-weight:600}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.chip{background:#fff;border:1px solid var(--line);border-radius:999px;padding:8px 15px;font-size:.88rem;font-weight:600;color:#33443a}
+.contact{background:var(--green);color:#fff}
+.contact h2{color:#fff}
+.contact .cols{display:grid;gap:30px;grid-template-columns:1.1fr .9fr;align-items:start}
+@media(max-width:820px){.contact .cols{grid-template-columns:1fr}}
+.contact a.big{display:inline-block;font-size:clamp(1.6rem,4vw,2.4rem);font-weight:800;color:#fff;text-decoration:none;letter-spacing:-.02em;margin:6px 0 4px}
+.hours{list-style:none;padding:0;margin:0;font-size:.95rem}
+.hours li{display:flex;justify-content:space-between;gap:16px;padding:7px 0;border-bottom:1px solid rgba(255,255,255,.18)}
+.hours li:last-child{border:0}
+footer{background:#0d1a14;color:#9fb3a7;font-size:.82rem;padding:26px 0}
+footer .row{display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between}
+.note{opacity:.75}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+  <div class="brand">Shelton's Lawn Care LLC<span>Lawn, Tree &amp; Landscaping · Lake Wales, FL</span></div>
+  <a class="btn btn-main" href="tel:+18632921329">Call (863) 292-1329</a>
+</div></header>
+
+<div class="hero">
+  <img src="https://images.unsplash.com/photo-1558904541-efa843a96f01?w=1800&q=80" alt="Green lawn and palms">
+  <div class="wrap inner">
+    <div class="rating"><span class="stars">★★★★★</span> 4.8 on Google · 95 reviews</div>
+    <h1>A cut lawn, trimmed trees and a clean yard — every visit.</h1>
+    <p class="lead">Brandon and his team look after yards across Lake Wales and east Polk County: mowing, trimming, palms and oaks kept in shape, brush cleared and everything hauled off when the job is done.</p>
+    <div class="cta">
+      <a class="btn btn-main" href="tel:+18632921329">Call or text (863) 292-1329</a>
+      <a class="btn btn-ghost" href="#estimate">Get a free estimate</a>
+    </div>
+  </div>
+</div>
+
+<section>
+  <div class="wrap">
+    <span class="eyebrow">What we do</span>
+    <h2>Lawn care, tree work and cleanup</h2>
+    <p style="max-width:44em;color:var(--muted)">One crew for the weekly maintenance and for the bigger jobs — the overgrown lot, the palm that has to come down, the storm debris nobody wants to deal with.</p>
+    <div class="grid" style="margin-top:26px">
+      <div class="card"><div class="tick"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M2.5 8.5l3.2 3.2L13.5 4" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></div><h3>Lawn maintenance</h3><p>Mowing, edging, trimming and blowing on a schedule that fits the property, residential or commercial.</p></div>
+      <div class="card"><div class="tick"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M2.5 8.5l3.2 3.2L13.5 4" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></div><h3>Palm &amp; tree trimming</h3><p>Palms cleaned up and oaks and ornamentals pruned properly — the right cut, at the right time of year.</p></div>
+      <div class="card"><div class="tick"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M2.5 8.5l3.2 3.2L13.5 4" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></div><h3>Brush clearing</h3><p>Overgrown lots, fence lines and back acreage cleared out and made usable again.</p></div>
+      <div class="card"><div class="tick"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M2.5 8.5l3.2 3.2L13.5 4" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></div><h3>Landscaping</h3><p>Beds refreshed, plants set and edges cut in so the front of the house looks cared for.</p></div>
+      <div class="card"><div class="tick"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M2.5 8.5l3.2 3.2L13.5 4" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></div><h3>Debris cleanup</h3><p>Storm limbs, old piles and job debris loaded and hauled away — nothing left at the curb.</p></div>
+      <div class="card"><div class="tick"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M2.5 8.5l3.2 3.2L13.5 4" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></div><h3>One-time cleanups</h3><p>Moving out, selling, or a yard that got away from you: we bring it back in one visit.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap two">
+    <div>
+      <span class="eyebrow">Why homeowners call us</span>
+      <h2>On time in an area where that is rare</h2>
+      <ul class="checks">
+        <li><strong>The crew shows up when they say.</strong> Customers call it out by name — arriving on time matters here.</li>
+        <li><strong>Work done quickly, without cutting corners.</strong> Big jobs finished in a day, not dragged over a week.</li>
+        <li><strong>Competitive pricing.</strong> The same feedback keeps coming back: quality work at a fair price.</li>
+        <li><strong>You talk to Brandon.</strong> The person quoting the job is the person running it.</li>
+      </ul>
+    </div>
+    <div><img class="shot" src="https://images.unsplash.com/photo-1558904541-efa843a96f01?w=1800&q=80" alt="Freshly cut lawn"></div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <span class="eyebrow">Reviews</span>
+    <h2>What customers say</h2>
+    <div class="grid" style="margin-top:22px">
+      <blockquote><p>&ldquo;Shelton's team of tree cutting specialists arrived on time — which is big for this area — and within hours completed the job with excellent results. Brandon is a very courteous professional and his team coordinated well.&rdquo;</p><div class="who">Google review</div></blockquote>
+      <blockquote><p>&ldquo;Brandon and his team just finished some landscaping in my front yard. They did a great job. He listened to what I wanted and executed the plan quickly and efficiently. I would not hesitate to recommend him.&rdquo;</p><div class="who">Pam K. · Google review</div></blockquote>
+      <blockquote><p>&ldquo;Excellent service and quality work at a very competitive price. They work quickly and efficiently and have not disappointed once.&rdquo;</p><div class="who">Google review</div></blockquote>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="estimate">
+  <div class="wrap">
+    <span class="eyebrow">Service area</span>
+    <h2>Proudly serving Lake Wales and east Polk County</h2>
+    <p style="max-width:44em;color:var(--muted)">Residential and small commercial work, one-time jobs and regular schedules. If you are not sure whether we cover your street, call and ask — we will tell you straight.</p>
+    <div class="chips"><span class="chip">Lake Wales</span><span class="chip">Winter Haven</span><span class="chip">Haines City</span><span class="chip">Dundee</span><span class="chip">Lake Hamilton</span><span class="chip">Babson Park</span><span class="chip">Frostproof</span><span class="chip">Polk County</span></div>
+  </div>
+</section>
+
+<section class="contact">
+  <div class="wrap cols">
+    <div>
+      <span class="eyebrow" style="color:#c9e6d4">Free estimate</span>
+      <h2>Send us a photo of your yard</h2>
+      <p style="color:#dcece3">Call or text and describe the job — a rough size and what you want done is enough. We will come out, look at it, and give you a price the same week.</p>
+      <a class="big" href="tel:+18632921329">(863) 292-1329</a>
+      <p style="color:#c9e6d4;margin:0">1661 Tiger Lake Rd, Lake Wales, FL 33898</p>
+      <div class="cta"><a class="btn btn-ghost" href="tel:+18632921329">Call now</a></div>
+    </div>
+    <div>
+      <h3 style="color:#fff;font-size:1rem;letter-spacing:.1em;text-transform:uppercase">Hours</h3>
+      <ul class="hours">
+        <li><span>Monday – Friday</span><span>Call for availability</span></li>
+        <li><span>Saturday</span><span>Call to confirm</span></li>
+        <li><span>Sunday</span><span>Closed</span></li>
+      </ul>
+      <p style="color:#c9e6d4;font-size:.88rem;margin-top:18px">Storm damage or an urgent cleanup? Call — we get to urgent jobs first when the schedule allows.</p>
+    </div>
+  </div>
+</section>
+
+<footer><div class="wrap row">
+  <div>Shelton's Lawn Care LLC · Lake Wales, FL · <a href="tel:+18632921329">(863) 292-1329</a></div>
+  <div class="note">Website concept prepared for Shelton's Lawn Care — not yet published.</div>
+</div></footer>
+</body>
+</html>
