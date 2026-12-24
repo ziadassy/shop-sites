@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Forno Pizza Co. | Wood fired pizza, made to order</title>
+<meta name="description" content="Wood fired pizza, fresh dough daily, pickup and delivery. Open Tuesday to Sunday from 4pm.">
+<style>
+:root{--ink:#17120f;--ink2:#4a3f38;--muted:#7d6f66;--line:#ecdfd3;--bg:#fffaf4;--red:#b8361f;--red2:#9c2b17;--gold:#e0a33a;--dark:#1d1512}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;line-height:1.55;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}a{color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 24px;border-radius:999px;font-weight:700;text-decoration:none;font-size:15px;border:1px solid transparent}
+.btn-p{background:var(--red);color:#fff}.btn-p:hover{background:var(--red2)}
+.btn-o{border-color:#d8c8ba;color:var(--ink);background:transparent}
+header{position:sticky;top:0;z-index:20;background:rgba(255,250,244,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:70px}
+.logo{font-weight:800;font-size:19px;letter-spacing:-.02em;text-decoration:none}
+.logo span{color:var(--red)}
+.nav nav{display:none;gap:26px;font-size:15px;color:var(--ink2)}
+@media(min-width:880px){.nav nav{display:flex}}
+.nav nav a{text-decoration:none}.nav nav a:hover{color:var(--red)}
+.hero{position:relative;overflow:hidden;background:
+ radial-gradient(700px 380px at 85% 10%,#ffe8cf 0%,rgba(255,232,207,0) 65%),
+ radial-gradient(600px 340px at 5% 0%,#ffe0d6 0%,rgba(255,224,214,0) 60%),var(--bg);
+ padding:64px 0 56px;border-bottom:1px solid var(--line)}
+@media(min-width:900px){.hero{padding:88px 0 80px}}
+.hero .grid{display:grid;gap:40px;grid-template-columns:1fr;align-items:center}
+@media(min-width:900px){.hero .grid{grid-template-columns:1.05fr .95fr;gap:56px}}
+.kicker{display:inline-block;font-size:12.5px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--red);background:#fdeee6;border:1px solid #f6d8c8;padding:7px 14px;border-radius:999px}
+h1{font-size:clamp(38px,6vw,62px);line-height:1;letter-spacing:-.03em;margin:20px 0 16px;font-weight:800}
+.lead{font-size:clamp(16px,1.9vw,19px);color:var(--ink2);max-width:32em;margin:0 0 26px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.facts{display:flex;flex-wrap:wrap;gap:24px;margin-top:32px;padding-top:24px;border-top:1px solid var(--line);font-size:13.5px;color:var(--muted)}
+.facts b{display:block;color:var(--ink);font-size:19px}
+.board{background:var(--dark);color:#fff;border-radius:20px;padding:28px;box-shadow:0 26px 60px -28px rgba(29,21,18,.6)}
+.board h3{margin:0 0 2px;font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--gold)}
+.board p{margin:0 0 18px;font-size:14px;color:#b8a99e}
+.item{display:flex;justify-content:space-between;gap:14px;padding:12px 0;border-bottom:1px dashed rgba(255,255,255,.16);font-size:14.5px}
+.item:last-child{border-bottom:0}
+.item span{color:#c8b9ae;font-size:13.5px}
+section{padding:64px 0}
+@media(min-width:900px){section{padding:86px 0}}
+h2{font-size:clamp(27px,3.6vw,40px);letter-spacing:-.025em;margin:0 0 8px;line-height:1.1}
+.sub{color:var(--ink2);margin:0 0 34px;max-width:38em}
+.menu{display:grid;gap:0;border-top:1px solid var(--line)}
+.mrow{display:flex;justify-content:space-between;align-items:baseline;gap:20px;padding:20px 2px;border-bottom:1px solid var(--line)}
+.mrow h3{margin:0 0 3px;font-size:17px;letter-spacing:-.01em}
+.mrow p{margin:0;font-size:14px;color:var(--muted);max-width:34em}
+.mrow b{font-size:18px;white-space:nowrap}
+@media(min-width:860px){.menu{grid-template-columns:1fr 1fr;column-gap:60px;border-top:0}.mrow{border-top:1px solid var(--line)}}
+.warm{background:#fdf1e6;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.cards{display:grid;gap:16px;grid-template-columns:1fr}
+@media(min-width:820px){.cards{grid-template-columns:repeat(3,1fr)}}
+.c{background:#fff;border:1px solid var(--line);border-radius:18px;padding:24px}
+.c h3{margin:0 0 8px;font-size:16.5px}
+.c p{margin:0;color:var(--muted);font-size:14.5px}
+.split{display:grid;gap:32px;grid-template-columns:1fr}
+@media(min-width:900px){.split{grid-template-columns:1fr 1fr;gap:56px;align-items:start}}
+.order{background:var(--red);color:#fff;border-radius:20px;padding:32px}
+.order h2{color:#fff;margin-bottom:12px}
+.order p{color:#ffd9cd;margin:0 0 22px}
+.row{display:flex;justify-content:space-between;gap:16px;padding:14px 0;border-bottom:1px solid rgba(255,255,255,.24);font-size:14.5px}
+.row span{color:#ffcbbd}.row:last-of-type{border-bottom:0}
+.order .btn{width:100%;margin-top:22px;background:#fff;color:var(--red)}
+.info .box{border:1px solid var(--line);border-radius:18px;padding:24px;margin-bottom:16px;background:#fff}
+.info h3{margin:0 0 8px;font-size:16px}
+.info p{color:var(--ink2);font-size:14.5px;margin:0}
+footer{background:var(--dark);color:#a2948a;padding:44px 0 32px;font-size:14px}
+footer b{color:#fff}
+.fgrid{display:flex;flex-wrap:wrap;gap:26px;justify-content:space-between}
+.note{margin-top:24px;padding-top:20px;border-top:1px solid rgba(255,255,255,.1);font-size:12.5px;color:#8a7c72}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="#top">Forno <span>Pizza</span> Co.</a>
+    <nav>
+      <a href="#menu">Menu</a>
+      <a href="#story">Our dough</a>
+      <a href="#visit">Visit</a>
+      <a href="#order">Order</a>
+    </nav>
+    <a class="btn btn-p" href="#order" style="padding:11px 18px;font-size:14px">Order now</a>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap grid">
+      <div>
+        <span class="kicker">Wood fired, since 2011</span>
+        <h1>Dough made this morning. Fired at 480 degrees.</h1>
+        <p class="lead">Twelve pizzas on the menu, a few sides, and that is it. Pickup in fifteen minutes, delivery inside four miles.</p>
+        <div class="cta">
+          <a class="btn btn-p" href="#order">Order for pickup</a>
+          <a class="btn btn-o" href="tel:+15550176630">Call (555) 017-6630</a>
+        </div>
+        <div class="facts">
+          <div><b>15 min</b>average pickup</div>
+          <div><b>4 miles</b>delivery area</div>
+          <div><b>Tue to Sun</b>4pm to 10pm</div>
+        </div>
+      </div>
+      <div class="board">
+        <h3>Tonight's specials</h3>
+        <p>Changed every morning. Ask what came in fresh.</p>
+        <div class="item"><div><b>Margherita</b><br><span>San Marzano, fior di latte, basil</span></div><b>$14</b></div>
+        <div class="item"><div><b>Hot honey pepperoni</b><br><span>Cup and char pepperoni, chili honey</span></div><b>$17</b></div>
+        <div class="item"><div><b>Mushroom and thyme</b><br><span>Roast mushroom, taleggio, thyme</span></div><b>$17</b></div>
+        <div class="item"><div><b>Garlic knots</b><br><span>Six, with marinara</span></div><b>$7</b></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="menu">
+    <div class="wrap">
+      <h2>The menu</h2>
+      <p class="sub">One size, twelve inches. Gluten free base on request, plus three dollars.</p>
+      <div class="menu">
+        <div class="mrow"><div><h3>Margherita</h3><p>San Marzano tomato, fior di latte, basil, olive oil</p></div><b>$14</b></div>
+        <div class="mrow"><div><h3>Pepperoni</h3><p>Cup and char pepperoni, mozzarella, oregano</p></div><b>$16</b></div>
+        <div class="mrow"><div><h3>Hot honey pepperoni</h3><p>Pepperoni, chili honey, mozzarella</p></div><b>$17</b></div>
+        <div class="mrow"><div><h3>Mushroom and thyme</h3><p>Roast mushroom, taleggio, thyme, black pepper</p></div><b>$17</b></div>
+        <div class="mrow"><div><h3>Four cheese</h3><p>Mozzarella, gorgonzola, taleggio, parmesan</p></div><b>$17</b></div>
+        <div class="mrow"><div><h3>Fennel sausage</h3><p>House sausage, red onion, chili flake</p></div><b>$18</b></div>
+        <div class="mrow"><div><h3>Marinara</h3><p>Tomato, garlic, oregano, no cheese</p></div><b>$12</b></div>
+        <div class="mrow"><div><h3>Garlic knots</h3><p>Six knots, marinara on the side</p></div><b>$7</b></div>
+        <div class="mrow"><div><h3>Chopped salad</h3><p>Little gem, radicchio, parmesan, lemon</p></div><b>$9</b></div>
+        <div class="mrow"><div><h3>Tiramisu</h3><p>Made here, serves two</p></div><b>$8</b></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="warm" id="story">
+    <div class="wrap">
+      <h2>How we do it</h2>
+      <p class="sub">Same three things every day, done properly.</p>
+      <div class="cards">
+        <div class="c"><h3>Dough at 7am</h3><p>Slow rise for eighteen hours. No shortcuts, no frozen bases.</p></div>
+        <div class="c"><h3>One oven, one temperature</h3><p>Wood fired at 480. Ninety seconds a pizza, blistered crust.</p></div>
+        <div class="c"><h3>Local where it counts</h3><p>Cheese from a dairy two hours away, produce from the market on Tuesday.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="visit">
+    <div class="wrap split">
+      <div class="order" id="order">
+        <h2>Order</h2>
+        <p>Call for pickup or delivery. Card over the phone, or pay at the counter.</p>
+        <div class="row"><span>Phone</span><b>(555) 017-6630</b></div>
+        <div class="row"><span>Email</span><b>hello@fornopizza.example</b></div>
+        <div class="row"><span>Address</span><b>210 Mill Road</b></div>
+        <div class="row"><span>Hours</span><b>Tue to Sun, 4pm to 10pm</b></div>
+        <div class="row"><span>Delivery</span><b>4 miles, $3 flat</b></div>
+        <a class="btn" href="tel:+15550176630">Call to order</a>
+      </div>
+      <div class="info">
+        <div class="box"><h3>Big orders</h3><p>Six pizzas or more, give us an hour. We do parties and office lunches most weeks.</p></div>
+        <div class="box"><h3>Allergies</h3><p>We handle wheat, dairy and nuts in one kitchen. Tell us when you order and we will be straight with you about what we can do.</p></div>
+        <div class="box"><h3>Dine in</h3><p>Twelve seats inside, six on the pavement in summer. No bookings, just walk in.</p></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="fgrid">
+      <div><b>Forno Pizza Co.</b><br>210 Mill Road</div>
+      <div>(555) 017-6630<br>hello@fornopizza.example</div>
+      <div>Tue to Sun, 4pm to 10pm<br>Closed Mondays</div>
+    </div>
+    <div class="note">Sample one page website built as a demo. Name, prices and details are placeholders.</div>
+  </div>
+</footer>
+</body>
+</html>
