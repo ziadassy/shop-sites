@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hollis & Co. | Antiques, salvage and old things worth keeping</title>
+<meta name="description" content="A small shop of antiques, salvage and vintage homeware. Open Wednesday to Sunday, 10 to 5.">
+<style>
+:root{--ink:#1a1714;--ink2:#453d36;--muted:#7a6f65;--line:#e4ddd3;--bg:#faf7f2;--brand:#5b3f2e;--brand2:#7a5641;--gold:#a8823c}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Georgia,"Times New Roman",serif;line-height:1.62;-webkit-font-smoothing:antialiased}
+.sans{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+img{max-width:100%;display:block}a{color:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:13px 24px;border-radius:2px;font-weight:600;text-decoration:none;font-size:14.5px;border:1px solid transparent;letter-spacing:.02em;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+.btn-p{background:var(--brand);color:#fff}.btn-p:hover{background:var(--brand2)}
+.btn-o{border-color:#cbbfae;color:var(--ink);background:transparent}
+header{position:sticky;top:0;z-index:20;background:rgba(250,247,242,.95);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:72px;gap:14px}
+.logo{font-size:19px;letter-spacing:.16em;text-transform:uppercase;text-decoration:none;font-weight:600;white-space:nowrap}
+.logo small{display:block;font-size:9.5px;letter-spacing:.3em;color:var(--muted);margin-top:2px;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+.nav nav{display:none;gap:24px;font-size:14px;letter-spacing:.06em;text-transform:uppercase;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;color:var(--ink2)}
+@media(min-width:880px){.nav nav{display:flex}}
+.nav nav a{text-decoration:none}.nav nav a:hover{color:var(--gold)}
+.hours-top{font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;display:none}
+@media(min-width:1000px){.hours-top{display:block}}
+.hero{padding:70px 0 60px;border-bottom:1px solid var(--line);background:
+ radial-gradient(800px 400px at 80% -20%,#f2e8da 0%,rgba(242,232,218,0) 60%),var(--bg)}
+@media(min-width:900px){.hero{padding:100px 0 88px}}
+.hero .in{max-width:44rem}
+.kicker{font-size:11.5px;letter-spacing:.28em;text-transform:uppercase;color:var(--gold);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;font-weight:700}
+h1{font-size:clamp(34px,5.2vw,58px);line-height:1.06;letter-spacing:-.015em;margin:20px 0 18px;font-weight:400}
+h1 em{font-style:italic;color:var(--brand)}
+.lead{font-size:clamp(16px,1.8vw,18.5px);color:var(--ink2);max-width:34em;margin:0 0 30px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.strip{display:flex;flex-wrap:wrap;gap:30px;margin-top:44px;padding-top:26px;border-top:1px solid var(--line);font-size:13.5px;color:var(--muted);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+.strip b{display:block;color:var(--ink);font-size:16px;letter-spacing:-.01em;font-weight:600}
+section{padding:64px 0}
+@media(min-width:900px){section{padding:84px 0}}
+h2{font-size:clamp(25px,3.3vw,36px);letter-spacing:-.01em;margin:0 0 10px;font-weight:400}
+.sub{color:var(--ink2);margin:0 0 36px;max-width:40em}
+.grid{display:grid;gap:28px;grid-template-columns:1fr}
+@media(min-width:760px){.grid{grid-template-columns:1fr 1fr}}
+.cat{border-top:1px solid var(--ink);padding-top:16px}
+.cat h3{margin:0 0 6px;font-size:17px;letter-spacing:.01em}
+.cat p{margin:0;color:var(--muted);font-size:15px}
+.alt{background:#f2ece2;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.list{list-style:none;padding:0;margin:0}
+.list li{padding:16px 0;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;gap:18px;font-size:15.5px}
+.list li span{color:var(--muted);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;font-size:14px}
+.split{display:grid;gap:34px;grid-template-columns:1fr}
+@media(min-width:900px){.split{grid-template-columns:1.05fr .95fr;gap:60px;align-items:start}}
+.visit{background:var(--brand);color:#f6efe6;padding:34px}
+.visit h2{color:#fff;margin-bottom:16px}
+.visit p{color:#ddc9b8;margin:0 0 24px;font-size:15px}
+.row{display:flex;justify-content:space-between;gap:16px;padding:13px 0;border-bottom:1px solid rgba(255,255,255,.2);font-size:14.5px;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+.row span{color:#c9b3a1}.row:last-of-type{border-bottom:0}
+.visit .btn{width:100%;margin-top:22px;background:#f6efe6;color:var(--brand)}
+.note{border:1px solid var(--line);padding:24px;margin-bottom:16px;background:#fff}
+.note h3{margin:0 0 8px;font-size:16px}
+.note p{margin:0;color:var(--ink2);font-size:15px}
+footer{background:#141210;color:#a2938a;padding:44px 0 32px;font-size:14px;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+footer b{color:#fff}
+.fgrid{display:flex;flex-wrap:wrap;gap:26px;justify-content:space-between}
+.note2{margin-top:24px;padding-top:20px;border-top:1px solid rgba(255,255,255,.1);font-size:12.5px;color:#7d706a}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="#top">Hollis <span style="color:var(--gold)">&amp;</span> Co.<small>Est. 1998</small></a>
+    <nav>
+      <a href="#find">What we have</a>
+      <a href="#store">The shop</a>
+      <a href="#visit">Visit</a>
+    </nav>
+    <div class="hours-top">Wed to Sun, 10 to 5</div>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap">
+      <div class="in">
+        <div class="kicker">Antiques and salvage</div>
+        <h1>Old things, <em>chosen carefully</em>, for houses that are still standing.</h1>
+        <p class="lead">Four rooms of furniture, frames, brass, crockery and salvage. Most of it is one of a kind, so the stock changes every week.</p>
+        <div class="cta">
+          <a class="btn btn-p" href="#visit">Plan a visit</a>
+          <a class="btn btn-o" href="mailto:hello@hollisandco.example?subject=Question%20about%20a%20piece">Ask about a piece</a>
+        </div>
+        <div class="strip">
+          <div><b>26 yrs</b>in the same shop</div>
+          <div><b>4 rooms</b>of stock</div>
+          <div><b>Wed to Sun</b>10 to 5</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="find">
+    <div class="wrap">
+      <h2>What we have</h2>
+      <p class="sub">New stock lands on Wednesdays. If you are chasing something in particular, send a photo or a description and we will keep an eye out.</p>
+      <div class="grid">
+        <div class="cat"><h3>Furniture</h3><p>Dressers, chairs, tables and wardrobes. Mostly 1900 to 1960, all of it usable.</p></div>
+        <div class="cat"><h3>Frames and mirrors</h3><p>Gilt, oak and plain wood. Singles and pairs, sizes from postcard to full length.</p></div>
+        <div class="cat"><h3>Crockery and glass</h3><p>China, jugs, decanters, odd cups. Good for replacing a broken piece from a set.</p></div>
+        <div class="cat"><h3>Salvage</h3><p>Doors, handles, hinges, tiles, cast iron. Pulled from houses before they come down.</p></div>
+        <div class="cat"><h3>Brass and metalware</h3><p>Fire tools, candlesticks, trays, door knockers.</p></div>
+        <div class="cat"><h3>Small things</h3><p>Books, prints, boxes, tools. Worth a slow hour on a Saturday.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="store">
+    <div class="wrap">
+      <h2>The shop</h2>
+      <p class="sub">A converted grain store on the old road out of town. Parking in front, and yes, the stairs are steep.</p>
+      <ul class="list">
+        <li><div><b>Held pieces</b><br><span>We hold anything for seven days with a small deposit.</span></div></li>
+        <li><div><b>Delivery</b><br><span>Local delivery from $40, larger pieces quoted on the day.</span></div></li>
+        <li><div><b>Buying</b><br><span>We buy single pieces and whole house clearances. Send a photo first.</span></div></li>
+        <li><div><b>Restoration</b><br><span>Chairs re-glued and cane replaced by a man we have used for twenty years.</span></div></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="visit">
+    <div class="wrap split">
+      <div class="visit">
+        <h2>Visit</h2>
+        <p>No appointment needed. Tea is usually on if you ask.</p>
+        <div class="row"><span>Address</span><b>14 Old Mill Road</b></div>
+        <div class="row"><span>Phone</span><b>(555) 016-9944</b></div>
+        <div class="row"><span>Email</span><b>hello@hollisandco.example</b></div>
+        <div class="row"><span>Open</span><b>Wed to Sun, 10 to 5</b></div>
+        <div class="row"><span>Closed</span><b>Mon and Tue</b></div>
+        <a class="btn" href="mailto:hello@hollisandco.example?subject=Planning%20a%20visit">Send a message</a>
+      </div>
+      <div>
+        <div class="note"><h3>Coming with a van?</h3><p>There is space in front for one van and a few cars. The yard gate is open during shop hours.</p></div>
+        <div class="note"><h3>Looking for something?</h3><p>Send a photo of the room and roughly what you want. We keep a list and call people when something close turns up.</p></div>
+        <div class="note"><h3>Clearances</h3><p>If a house needs emptying, send a few photos. We can usually give an answer in a day.</p></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="fgrid">
+      <div><b>Hollis &amp; Co.</b><br>14 Old Mill Road</div>
+      <div>(555) 016-9944<br>hello@hollisandco.example</div>
+      <div>Wed to Sun, 10 to 5<br>Closed Mon and Tue</div>
+    </div>
+    <div class="note2">Sample one page website built as a demo. Name, prices and details are placeholders.</div>
+  </div>
+</footer>
+</body>
+</html>
