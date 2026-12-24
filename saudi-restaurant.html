@@ -1,0 +1,663 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>بيت المندي | مطعم مندي ومشاوي في الرياض</title>
+<meta name="description" content="بيت المندي: مندي لحم ودجاج على الأصول، مظبي وحنيذ ومشاوي على الفحم، في حي الملقا بالرياض. جلسات عائلية وتوصيل داخل الرياض.">
+<meta name="theme-color" content="#0C0B0A">
+<meta property="og:title" content="بيت المندي | مطعم مندي ومشاوي في الرياض">
+<meta property="og:description" content="مندي على الأصول، لحم طازج يوميًا، وجلسات عائلية في حي الملقا بالرياض.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1696950169170-a433c9eefac4?w=1200&q=70&auto=format&fit=crop">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://images.unsplash.com">
+<link rel="preload" as="image" href="https://images.unsplash.com/photo-1696950169170-a433c9eefac4?w=1800&q=72&auto=format&fit=crop">
+<link href="https://fonts.googleapis.com/css2?family=Reem+Kufi:wght@400;500;600;700&family=Tajawal:wght@400;500;700;800;900&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23C9A227'/%3E%3Cpath d='M9 21c0-4 3-7 7-7s7 3 7 7z' fill='%230C0B0A'/%3E%3Ccircle cx='16' cy='10' r='2.4' fill='%230C0B0A'/%3E%3C/svg%3E">
+<style>
+:root{
+  --ink:#0C0B0A; --ink2:#12100D; --card:#17140F; --card2:#1D1912;
+  --line:rgba(233,223,206,.12); --line2:rgba(233,223,206,.24);
+  --gold:#C9A227; --gold-l:#E4C158; --gold-d:#9A7A16;
+  --txt:#F2EAD9; --mut:#B7AC97; --mut2:#8A806D;
+  --r:20px; --max:1180px;
+  --sh:0 24px 70px -26px rgba(0,0,0,.85);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;background:var(--ink);color:var(--txt);
+  font-family:'Tajawal',system-ui,-apple-system,'Segoe UI',sans-serif;
+  font-size:16.5px;line-height:1.8;font-weight:400;overflow-x:hidden;-webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+h1,h2,h3,h4{margin:0;line-height:1.25;font-family:'Reem Kufi',system-ui,sans-serif;font-weight:600;letter-spacing:0}
+p{margin:0}
+::selection{background:var(--gold);color:#0C0B0A}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border-radius:4px}
+.wrap{width:100%;max-width:var(--max);margin-inline:auto;padding-inline:22px}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:13px;font-weight:700;color:var(--gold-l);letter-spacing:.06em}
+.eyebrow::before{content:"";width:28px;height:1px;background:linear-gradient(to left,var(--gold),transparent);display:block}
+.muted{color:var(--mut)}
+.pattern{background-image:repeating-linear-gradient(45deg,rgba(201,162,39,.05) 0 2px,transparent 2px 12px),repeating-linear-gradient(-45deg,rgba(201,162,39,.05) 0 2px,transparent 2px 12px)}
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:15px 26px;border-radius:8px;font-weight:800;font-size:15.5px;border:1.5px solid transparent;transition:transform .18s,background .18s,border-color .18s,color .18s}
+.btn:active{transform:scale(.98)}
+.btn-gold{background:linear-gradient(180deg,var(--gold-l),var(--gold));color:#14110A;box-shadow:0 14px 34px -14px rgba(201,162,39,.6)}
+.btn-gold:hover{transform:translateY(-2px);background:linear-gradient(180deg,#EFCF6B,var(--gold))}
+.btn-line{border-color:var(--line2);color:var(--txt);background:rgba(255,255,255,.02)}
+.btn-line:hover{border-color:var(--gold);color:var(--gold-l);transform:translateY(-2px)}
+.btn svg{width:17px;height:17px;flex:none}
+/* top */
+.top{position:fixed;inset-inline:0;top:0;z-index:60;padding-block:16px;border-bottom:1px solid transparent;transition:background .25s,border-color .25s,padding .25s}
+.top.stuck{background:rgba(12,11,10,.9);backdrop-filter:blur(14px) saturate(140%);border-bottom-color:var(--line);padding-block:10px}
+.top .wrap{display:flex;align-items:center;gap:16px}
+.brand{display:flex;align-items:center;gap:11px;flex:none}
+.brand .mark{width:42px;height:42px;border-radius:10px;background:linear-gradient(160deg,var(--gold-l),var(--gold-d));display:grid;place-items:center;box-shadow:0 10px 26px -12px rgba(201,162,39,.75)}
+.brand .mark svg{width:22px;height:22px}
+.brand b{display:block;font-family:'Reem Kufi',sans-serif;font-size:19px;font-weight:700;line-height:1.1}
+.brand small{display:block;font-size:11px;color:var(--mut2);margin-top:3px;letter-spacing:.02em}
+.nav{display:flex;align-items:center;gap:2px;margin-inline-start:auto}
+.nav a{padding:9px 12px;border-radius:6px;font-size:14.5px;font-weight:500;color:#D8CEBB;transition:color .15s,background .15s}
+.nav a:hover{color:var(--gold-l);background:rgba(201,162,39,.08)}
+.top .btn{padding:12px 20px;font-size:14px;flex:none}
+.burger{display:none;width:44px;height:44px;border:1px solid var(--line2);border-radius:8px;place-items:center;flex:none}
+.burger span{display:block;width:18px;height:2px;background:var(--txt);border-radius:2px;position:relative;transition:.2s}
+.burger span::before,.burger span::after{content:"";position:absolute;inset-inline-start:0;width:18px;height:2px;background:var(--txt);border-radius:2px;transition:.2s}
+.burger span::before{top:-6px}.burger span::after{top:6px}
+body.menu-open .burger span{background:transparent}
+body.menu-open .burger span::before{top:0;transform:rotate(45deg)}
+body.menu-open .burger span::after{top:0;transform:rotate(-45deg)}
+.drawer{position:fixed;inset:0;z-index:55;background:rgba(12,11,10,.98);display:flex;flex-direction:column;justify-content:center;gap:4px;padding:90px 26px 40px;opacity:0;visibility:hidden;transition:opacity .25s,visibility .25s}
+body.menu-open .drawer{opacity:1;visibility:visible}
+.drawer a{font-family:'Reem Kufi',sans-serif;font-size:24px;padding:12px 0;border-bottom:1px solid var(--line)}
+.drawer .btn{margin-top:24px}
+/* hero */
+.hero{position:relative;min-height:100svh;display:flex;flex-direction:column;justify-content:center;padding-top:130px;padding-bottom:40px;isolation:isolate;overflow:hidden}
+.hero-bg{position:absolute;inset:0;z-index:-2}
+.hero-bg img{width:100%;height:100%;object-fit:cover;object-position:50% 45%;transform:scale(1.03);animation:zoom 20s ease-out forwards}
+@keyframes zoom{to{transform:scale(1)}}
+.hero-bg::after{content:"";position:absolute;inset:0;background:
+  linear-gradient(to top,#0C0B0A 1%,rgba(12,11,10,.93) 32%,rgba(12,11,10,.74) 62%,rgba(12,11,10,.86) 100%),
+  radial-gradient(62% 46% at 50% 46%,rgba(12,11,10,.62),transparent 72%),
+  radial-gradient(90% 60% at 50% 0%,rgba(201,162,39,.18),transparent 70%)}
+.hero-inner{text-align:center;max-width:840px;margin-inline:auto}
+.hero .rule{width:1px;height:46px;background:linear-gradient(to bottom,transparent,var(--gold));margin:0 auto 22px}
+.hero h1{font-size:clamp(38px,8.4vw,76px);line-height:1.1;margin-top:16px}
+.hero h1 em{font-style:normal;color:var(--gold-l);display:block}
+.hero p.lead{margin:22px auto 0;max-width:52ch;font-size:clamp(15.5px,2vw,18.5px);color:#E3DAC8;line-height:1.9}
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:30px}
+.hero-chips{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:30px}
+.hero-chips span{font-size:12.5px;color:#D6CCB8;border:1px solid var(--line);background:rgba(12,11,10,.5);padding:7px 14px;border-radius:100px}
+.hero-chips span b{color:var(--gold-l);font-weight:700}
+.scroll-hint{position:absolute;inset-inline-start:50%;bottom:16px;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:6px;color:var(--mut2);font-size:11px}
+.scroll-hint i{width:1px;height:32px;background:linear-gradient(to bottom,var(--gold),transparent);display:block}
+</style>
+</head>
+<body>
+<style>
+/* sections */
+.sec{padding-block:clamp(60px,8.4vw,108px);position:relative}
+.sec-head{max-width:620px;margin-bottom:clamp(30px,4.4vw,52px)}
+.sec-head h2{font-size:clamp(28px,5vw,46px);margin-top:12px;line-height:1.2}
+.sec-head p{margin-top:14px;color:var(--mut);font-size:16.5px;max-width:50ch}
+.sec-head.center{margin-inline:auto;text-align:center}
+.sec-head.center p{margin-inline:auto}
+.divider{display:flex;align-items:center;gap:12px;justify-content:center;margin-bottom:18px}
+.divider i{width:44px;height:1px;background:var(--line2)}
+.divider span{width:7px;height:7px;border:1px solid var(--gold);transform:rotate(45deg)}
+/* story */
+.story{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(26px,4.6vw,60px);align-items:center}
+.story-img{position:relative;border-radius:var(--r);overflow:hidden;border:1px solid var(--line)}
+.story-img img{width:100%;height:100%;object-fit:cover;aspect-ratio:4/3.2}
+.story-img::after{content:"";position:absolute;inset:0;box-shadow:inset 0 0 0 1px rgba(201,162,39,.18);border-radius:var(--r)}
+.story-badge{position:absolute;bottom:14px;inset-inline-start:14px;background:rgba(12,11,10,.78);border:1px solid rgba(201,162,39,.35);color:var(--gold-l);font-size:12px;font-weight:700;padding:7px 13px;border-radius:100px;backdrop-filter:blur(6px)}
+.story h2{font-size:clamp(27px,4.4vw,42px);margin-top:12px}
+.story p{margin-top:16px;color:var(--mut);line-height:1.9}
+.story-facts{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:26px;border-top:1px solid var(--line);padding-top:22px}
+.story-facts div{text-align:center}
+.story-facts b{display:block;font-family:'Reem Kufi',sans-serif;font-size:26px;color:var(--gold-l);line-height:1}
+.story-facts span{display:block;font-size:12px;color:var(--mut2);margin-top:7px}
+/* menu */
+.menu{background:var(--ink2);border-block:1px solid var(--line)}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-bottom:34px}
+.tabs button{padding:10px 20px;border-radius:100px;border:1px solid var(--line2);font-size:14.5px;font-weight:700;color:#C9BFA9;transition:.18s}
+.tabs button:hover{border-color:var(--gold);color:#fff}
+.tabs button[aria-selected="true"]{background:linear-gradient(180deg,var(--gold-l),var(--gold));border-color:var(--gold);color:#14110A}
+.menu-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px 34px}
+.dish{display:grid;grid-template-columns:1fr auto;gap:6px 14px;padding:16px 0;border-bottom:1px dashed rgba(233,223,206,.14)}
+.dish h3{font-size:17px;font-family:'Tajawal',sans-serif;font-weight:800;display:flex;align-items:center;gap:8px}
+.dish .tag{font-size:10.5px;font-weight:700;color:var(--gold-l);border:1px solid rgba(201,162,39,.4);border-radius:100px;padding:2px 8px;font-family:'Tajawal',sans-serif}
+.dish p{grid-column:1/2;font-size:13.5px;color:var(--mut2);line-height:1.6}
+.dish .price{grid-row:1;grid-column:2;font-family:'Reem Kufi',sans-serif;font-size:18px;color:var(--gold-l);white-space:nowrap;align-self:start}
+.dish .price small{font-size:11px;color:var(--mut2);font-family:'Tajawal',sans-serif;margin-inline-start:3px}
+.menu-note{text-align:center;margin-top:30px;font-size:13px;color:var(--mut2)}
+/* signature cards */
+.sig{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.sig-card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;transition:transform .25s,border-color .25s}
+.sig-card:hover{transform:translateY(-4px);border-color:rgba(201,162,39,.4)}
+.sig-card img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.sig-body{padding:18px 18px 22px}
+.sig-body h3{font-size:18px;margin-bottom:6px}
+.sig-body p{font-size:13.5px;color:var(--mut);line-height:1.7}
+.sig-foot{display:flex;align-items:center;justify-content:space-between;margin-top:14px;border-top:1px solid var(--line);padding-top:12px}
+.sig-foot b{font-family:'Reem Kufi',sans-serif;color:var(--gold-l);font-size:17px}
+.sig-foot span{font-size:12px;color:var(--mut2)}
+/* gallery */
+.gal{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;grid-auto-rows:190px}
+.gal button{border-radius:12px;overflow:hidden;padding:0;position:relative;background:var(--card);border:1px solid var(--line)}
+.gal img{width:100%;height:100%;object-fit:cover;transition:transform .6s cubic-bezier(.2,.7,.3,1),filter .35s;filter:brightness(.9) saturate(1.05)}
+.gal button:hover img{transform:scale(1.06);filter:brightness(1.02)}
+.gal .tall{grid-row:span 2}
+.lb{position:fixed;inset:0;z-index:90;background:rgba(6,5,4,.95);display:grid;place-items:center;padding:24px;opacity:0;visibility:hidden;transition:opacity .25s,visibility .25s}
+.lb.on{opacity:1;visibility:visible}
+.lb img{max-width:min(1080px,94vw);max-height:86vh;border-radius:12px;box-shadow:var(--sh)}
+.lb-close{position:absolute;top:20px;inset-inline-end:20px;width:44px;height:44px;border-radius:50%;border:1px solid var(--line2);display:grid;place-items:center;font-size:22px;color:#fff;background:rgba(255,255,255,.06)}
+/* reviews */
+.reviews{background:var(--ink2);border-block:1px solid var(--line)}
+.rev-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.rev{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:24px 22px;display:flex;flex-direction:column;gap:14px}
+.stars{display:flex;gap:3px;color:var(--gold-l)}
+.stars svg{width:15px;height:15px}
+.rev p{font-size:14.5px;line-height:1.9;color:#DDD4C2}
+.rev footer{display:flex;align-items:center;gap:11px;margin-top:auto;border-top:1px solid var(--line);padding-top:14px}
+.av{width:38px;height:38px;border-radius:50%;background:linear-gradient(150deg,var(--gold-l),var(--gold-d));color:#14110A;display:grid;place-items:center;font-weight:900;font-size:15px;flex:none}
+.rev footer b{display:block;font-size:14px}
+.rev footer small{display:block;font-size:12px;color:var(--mut2)}
+/* contact */
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,3.6vw,48px);align-items:start}
+.info-list{display:flex;flex-direction:column;gap:2px;margin-top:22px;border-top:1px solid var(--line)}
+.info-list>div{display:flex;gap:14px;padding:16px 0;border-bottom:1px solid var(--line)}
+.ico{width:42px;height:42px;border-radius:10px;display:grid;place-items:center;background:rgba(201,162,39,.1);border:1px solid rgba(201,162,39,.28);color:var(--gold-l);flex:none}
+.ico svg{width:20px;height:20px}
+.info-list h4{font-size:15px;margin-bottom:3px;font-family:'Tajawal',sans-serif;font-weight:800}
+.info-list p{font-size:14px;color:var(--mut);line-height:1.7}
+.hours{display:grid;grid-template-columns:1fr auto;gap:5px 16px;font-size:13.5px;margin-top:6px;max-width:290px}
+.hours span{color:var(--mut)}
+.hours b{color:#EFE6D5;font-weight:700}
+.wa-row{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+.wa-btn{display:inline-flex;align-items:center;gap:9px;background:rgba(37,211,102,.12);border:1px solid rgba(37,211,102,.4);color:#8FE7B0;padding:12px 18px;border-radius:8px;font-weight:800;font-size:14px;transition:.18s}
+.wa-btn:hover{background:rgba(37,211,102,.2)}
+.wa-btn svg{width:18px;height:18px;flex:none}
+.map-card{border:1px solid var(--line);border-radius:var(--r);overflow:hidden;background:var(--card);margin-top:18px}
+.map-canvas{position:relative;overflow:hidden;display:grid;grid-template-columns:repeat(3,1fr);background:#15130F;line-height:0}
+.map-canvas img{width:100%;height:auto;aspect-ratio:1/1;display:block;filter:invert(1) hue-rotate(185deg) brightness(.78) contrast(.9) saturate(.45);opacity:.9}
+.map-canvas::after{content:"";position:absolute;inset:0;background:radial-gradient(70% 70% at 50% 55%,transparent,rgba(12,11,10,.55));pointer-events:none}
+.map-pin{position:absolute;inset-inline-start:50%;top:52%;width:14px;height:14px;margin:-7px 0 0 -7px;border-radius:50%;background:var(--gold-l);box-shadow:0 0 0 6px rgba(201,162,39,.25),0 0 0 14px rgba(201,162,39,.1);z-index:2}
+.map-label{position:absolute;inset-inline-start:50%;top:52%;transform:translate(14px,-50%);background:rgba(12,11,10,.85);border:1px solid rgba(201,162,39,.4);color:var(--gold-l);font-size:11.5px;font-weight:700;padding:4px 9px;border-radius:100px;white-space:nowrap;z-index:2;backdrop-filter:blur(4px)}
+.map-foot{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 14px;border-top:1px solid var(--line);font-size:12.5px;color:var(--mut2)}
+.map-foot button{color:var(--gold-l);font-weight:700;font-size:12.5px;text-decoration:underline}
+.form-card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:clamp(20px,3vw,30px);box-shadow:var(--sh)}
+.form-card h3{font-size:20px;margin-bottom:6px}
+.form-card .hint{font-size:13.5px;color:var(--mut);margin-bottom:18px}
+.field{margin-bottom:13px}
+.field label{display:block;font-size:13px;font-weight:700;color:#D5CBB8;margin-bottom:6px}
+.field input,.field select,.field textarea{width:100%;padding:13px 14px;border-radius:8px;background:#100E0B;border:1px solid var(--line2);color:#8C8371;font:inherit;font-size:14.5px}
+.field input:disabled,.field select:disabled,.field textarea:disabled{opacity:.9;cursor:not-allowed}
+.demo-note{display:flex;gap:9px;align-items:flex-start;background:rgba(201,162,39,.08);border:1px solid rgba(201,162,39,.3);color:#EADFB9;border-radius:8px;padding:11px 13px;font-size:12.5px;line-height:1.6;margin-bottom:14px}
+.demo-note svg{width:15px;height:15px;flex:none;margin-top:3px;color:var(--gold-l)}
+/* footer */
+.foot{border-top:1px solid var(--line);padding-block:38px 30px;background:var(--ink)}
+.foot-top{display:flex;flex-wrap:wrap;gap:24px;justify-content:space-between;align-items:flex-start}
+.foot-nav{display:flex;flex-wrap:wrap;gap:8px 20px;font-size:14px;color:var(--mut)}
+.foot-nav a:hover{color:var(--gold-l)}
+.foot-bottom{display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;align-items:center;margin-top:26px;padding-top:20px;border-top:1px solid var(--line);font-size:12.5px;color:var(--mut2)}
+/* toast */
+.toast{position:fixed;inset-inline:0;bottom:24px;z-index:120;display:flex;justify-content:center;pointer-events:none;padding-inline:18px}
+.toast div{background:linear-gradient(180deg,var(--gold-l),var(--gold));color:#14110A;font-weight:800;font-size:14px;padding:12px 22px;border-radius:8px;box-shadow:0 18px 50px -18px rgba(201,162,39,.7);opacity:0;transform:translateY(14px);transition:opacity .25s,transform .25s}
+.toast.on div{opacity:1;transform:translateY(0)}
+/* reveal */
+.rv{opacity:0;transform:translateY(24px);transition:opacity .7s cubic-bezier(.2,.7,.3,1),transform .7s cubic-bezier(.2,.7,.3,1)}
+.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}html{scroll-behavior:auto}}
+/* responsive */
+@media (max-width:1000px){
+  .story{grid-template-columns:1fr}
+  .menu-grid{grid-template-columns:1fr;gap:0 0}
+  .sig{grid-template-columns:1fr 1fr}
+  .rev-grid{grid-template-columns:1fr}
+  .contact-grid{grid-template-columns:1fr}
+  .nav{display:none}
+  .burger{display:grid}
+  .top .btn.hide-m{display:none}
+  .gal{grid-template-columns:repeat(3,1fr)}
+}
+@media (max-width:680px){
+  body{font-size:16px}
+  .hero{padding-top:112px;min-height:92svh}
+  .hero-cta .btn{flex:1 1 auto}
+  .sig{grid-template-columns:1fr}
+  .gal{grid-template-columns:repeat(2,1fr);grid-auto-rows:132px}
+  .gal .tall{grid-row:span 1}
+  .gal a:last-child{grid-column:1/-1}
+  .sig a img,.sig .sig-img{height:230px}
+  .story-facts b{font-size:22px}
+  .foot-top{flex-direction:column}
+  .scroll-hint{display:none}
+}
+</style>
+<header class="top" id="top">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="بيت المندي">
+      <span class="mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#14110A" stroke-width="2" stroke-linecap="round"><path d="M4 19h16M6 19c0-4 2.7-7 6-7s6 3 6 7"/><path d="M12 8V5"/><circle cx="12" cy="3.6" r="1.4" fill="#14110A" stroke="none"/></svg>
+      </span>
+      <span><b>بيت المندي</b><small>مندي ومشاوي على الأصول</small></span>
+    </a>
+    <nav class="nav" aria-label="التنقل">
+      <a href="#story">قصتنا</a>
+      <a href="#menu">المنيو</a>
+      <a href="#gallery">المعرض</a>
+      <a href="#reviews">آراء الضيوف</a>
+      <a href="#visit">الموقع</a>
+    </nav>
+    <button class="btn btn-gold hide-m" data-demo="الحجز متاح في النسخة الكاملة">احجز طاولة</button>
+    <button class="burger" id="burger" aria-label="القائمة" aria-expanded="false"><span></span></button>
+  </div>
+</header>
+
+<div class="drawer" id="drawer">
+  <a href="#story">قصتنا</a>
+  <a href="#menu">المنيو</a>
+  <a href="#gallery">المعرض</a>
+  <a href="#reviews">آراء الضيوف</a>
+  <a href="#visit">الموقع والتواصل</a>
+  <button class="btn btn-gold" data-demo="الحجز متاح في النسخة الكاملة">احجز طاولة</button>
+</div>
+
+<section class="hero" id="hero">
+  <div class="hero-bg">
+    <img src="https://images.unsplash.com/photo-1696950169170-a433c9eefac4?w=1800&q=72&auto=format&fit=crop" alt="طبق مندي لحم على الأرز" fetchpriority="high" width="1800" height="1200">
+  </div>
+  <div class="wrap hero-inner">
+    <div class="rule" aria-hidden="true"></div>
+    <span class="eyebrow">حي الملقا · الرياض</span>
+    <h1>مندي على الأصول<em>وطعم ما ينسى</em></h1>
+    <p class="lead">لحم طازج يوميًا، أرز بسمتي معطّر بالزعفران، وطبخ على الحجر على أصوله. تعال جلسة عائلية، أو اطلب للبيت ونوصّل لك ساخن.</p>
+    <div class="hero-cta">
+      <button class="btn btn-gold" data-demo="الحجز متاح في النسخة الكاملة">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        احجز طاولة
+      </button>
+      <a class="btn btn-line" href="#menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h10"/></svg>
+        شوف المنيو والأسعار
+      </a>
+    </div>
+    <div class="hero-chips">
+      <span><b>توصيل</b> داخل الرياض</span>
+      <span><b>جلسات</b> عائلية خاصة</span>
+      <span><b>لحم</b> طازج يوميًا</span>
+    </div>
+  </div>
+  <div class="scroll-hint" aria-hidden="true"><span>اكتشف المطعم</span><i></i></div>
+</section>
+
+<section class="sec" id="story">
+  <div class="wrap">
+    <div class="story">
+      <div class="story-img rv">
+        <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=1200&q=70&auto=format&fit=crop" alt="جلسة المطعم من الداخل" loading="lazy" width="1200" height="900">
+        <span class="story-badge">منذ 2014</span>
+      </div>
+      <div class="rv">
+        <span class="eyebrow">قصتنا</span>
+        <h2>طبخ على الحجر، مو على السرعة</h2>
+        <p>بدينا في الملقا بمطبخ واحد وطريقة واحدة ما تغيّرت: لحم يوصّل طازج كل صباح، أرز يطبخ على البخار ساعتين، وفحم يشتعل قبل ما يفتح المطعم بساعة.</p>
+        <p>اليوم صارت عندنا ثلاث صالات، وجلسات عائلية مستقلة، ونفس الوصفة اللي عرفنا بها من أول يوم. كل طبق يطلع من المطبخ يمر على الشيف قبل ما يوصل للطاولة.</p>
+        <div class="story-facts">
+          <div><b>12</b><span>سنة في الملقا</span></div>
+          <div><b>3</b><span>صالات وجلسات</span></div>
+          <div><b>4.8</b><span>تقييم الضيوف</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="sec menu" id="menu">
+  <div class="wrap">
+    <div class="sec-head center rv">
+      <div class="divider" aria-hidden="true"><i></i><span></span><i></i></div>
+      <span class="eyebrow" style="justify-content:center">المنيو</span>
+      <h2>أطباقنا وأسعارنا</h2>
+      <p>الأسعار بالريال السعودي، وتشمل الضريبة. الطلب داخل المطعم أو سفري أو توصيل داخل الرياض.</p>
+    </div>
+    <div class="tabs" id="tabs" role="tablist" aria-label="أقسام المنيو"></div>
+    <div class="menu-grid" id="menuGrid" role="tabpanel" aria-live="polite"></div>
+    <p class="menu-note">الأسعار استرشادية للنموذج · المنيو الكامل والتحديثات اليومية في النسخة النهائية</p>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <span class="eyebrow">الأكثر طلبًا</span>
+      <h2>ثلاثة أطباق يعرفها زوارنا</h2>
+      <p>لو أول مرة تجينا، ابدأ بواحد من هذي. تكفي شخصين إلى ثلاثة مع المقبلات.</p>
+    </div>
+    <div class="sig">
+      <article class="sig-card rv">
+        <img src="https://images.unsplash.com/photo-1603496987674-79600a000f55?w=900&q=70&auto=format&fit=crop" alt="طبق مندي دجاج" loading="lazy" width="900" height="675">
+        <div class="sig-body">
+          <h3>مندي دجاج</h3>
+          <p>نص دجاج مطبوخ على الحجر، أرز بسمتي بالزعفران، مع صوص الدقوس والخبز.</p>
+          <div class="sig-foot"><b>65 ريال</b><span>يكفي شخصين</span></div>
+        </div>
+      </article>
+      <article class="sig-card rv">
+        <img src="https://images.unsplash.com/photo-1558030089-02acba3c214e?w=900&q=70&auto=format&fit=crop" alt="لحم مظبي على الفحم" loading="lazy" width="900" height="675">
+        <div class="sig-body">
+          <h3>مظبي لحم</h3>
+          <p>قطعة غنم تُشوى على الفحم أربع ساعات، تنقدّم مع الأرز والمقبلات.</p>
+          <div class="sig-foot"><b>155 ريال</b><span>يكفي ثلاثة</span></div>
+        </div>
+      </article>
+      <article class="sig-card rv">
+        <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=900&q=70&auto=format&fit=crop" alt="مشاوي مشكلة" loading="lazy" width="900" height="675">
+        <div class="sig-body">
+          <h3>مشاوي مشكلة</h3>
+          <p>كباب لحم، شيش طاووق، وريش غنم، مع الأرز والخضار المشوية.</p>
+          <div class="sig-foot"><b>120 ريال</b><span>يكفي شخصين</span></div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="gallery">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <span class="eyebrow">المعرض</span>
+      <h2>من المطبخ والصالة</h2>
+      <p>صور من أطباقنا وجلساتنا داخل المطعم في حي الملقا.</p>
+    </div>
+    <div class="gal rv">
+      <button data-full="https://images.unsplash.com/photo-1696950169936-7e00c08955e4?w=1400&q=75&auto=format&fit=crop" aria-label="طبق أرز ولحم"><img src="https://images.unsplash.com/photo-1696950169936-7e00c08955e4?w=700&q=65&auto=format&fit=crop" alt="طبق أرز مع لحم" loading="lazy"></button>
+      <button data-full="https://images.unsplash.com/photo-1633945274309-2c16c9682a8c?w=1400&q=75&auto=format&fit=crop" aria-label="طبق كبسة"><img src="https://images.unsplash.com/photo-1633945274309-2c16c9682a8c?w=700&q=65&auto=format&fit=crop" alt="طبق كبسة لحم" loading="lazy"></button>
+      <button data-full="https://images.unsplash.com/photo-1558030089-02acba3c214e?w=1400&q=75&auto=format&fit=crop" aria-label="لحم على الفحم"><img src="https://images.unsplash.com/photo-1558030089-02acba3c214e?w=700&q=65&auto=format&fit=crop" alt="لحم على الفحم" loading="lazy"></button>
+      <button data-full="https://images.unsplash.com/photo-1618597778480-8c5d3f2d3ba8?w=1400&q=75&auto=format&fit=crop" aria-label="دلة قهوة عربية"><img src="https://images.unsplash.com/photo-1618597778480-8c5d3f2d3ba8?w=700&q=65&auto=format&fit=crop" alt="دلة قهوة عربية" loading="lazy"></button>
+      <button data-full="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=1400&q=75&auto=format&fit=crop" aria-label="مشاوي"><img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=700&q=65&auto=format&fit=crop" alt="مشاوي على الفحم" loading="lazy"></button>
+      <button data-full="https://images.unsplash.com/photo-1564624171349-46ed471bf4e3?w=1400&q=75&auto=format&fit=crop" aria-label="أباريق قهوة"><img src="https://images.unsplash.com/photo-1564624171349-46ed471bf4e3?w=700&q=65&auto=format&fit=crop" alt="أباريق قهوة عربية" loading="lazy"></button>
+      <button data-full="https://images.unsplash.com/photo-1633677491262-0a51b9851f46?w=1400&q=75&auto=format&fit=crop" aria-label="تمر"><img src="https://images.unsplash.com/photo-1633677491262-0a51b9851f46?w=700&q=65&auto=format&fit=crop" alt="طبق تمر" loading="lazy"></button>
+      <button data-full="https://images.unsplash.com/photo-1494346480775-936a9f0d0877?w=1400&q=75&auto=format&fit=crop" aria-label="جلسة المطعم"><img src="https://images.unsplash.com/photo-1494346480775-936a9f0d0877?w=700&q=65&auto=format&fit=crop" alt="جلسة داخل المطعم" loading="lazy"></button>
+      <button data-full="https://images.unsplash.com/photo-1696950171231-6d2f55a8cbec?w=1400&q=75&auto=format&fit=crop" aria-label="طبق لحم بالأرز"><img src="https://images.unsplash.com/photo-1696950171231-6d2f55a8cbec?w=700&q=65&auto=format&fit=crop" alt="طبق لحم مع أرز" loading="lazy"></button>
+    </div>
+  </div>
+</section>
+<section class="sec reviews" id="reviews">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <span class="eyebrow">آراء الضيوف</span>
+      <h2>كلام من زوار المطعم</h2>
+    </div>
+    <div class="rev-grid">
+      <article class="rev rv">
+        <div class="stars" aria-label="خمس نجوم"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.3 6.9.9-5 4.8 1.3 6.8L12 17.6 5.9 20.8 7.2 14l-5-4.8 6.9-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.3 6.9.9-5 4.8 1.3 6.8L12 17.6 5.9 20.8 7.2 14l-5-4.8 6.9-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.3 6.9.9-5 4.8 1.3 6.8L12 17.6 5.9 20.8 7.2 14l-5-4.8 6.9-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.3 6.9.9-5 4.8 1.3 6.8L12 17.6 5.9 20.8 7.2 14l-5-4.8 6.9-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.3 6.9.9-5 4.8 1.3 6.8L12 17.6 5.9 20.8 7.2 14l-5-4.8 6.9-.9z"/></svg></div>
+        <p>«المندي عندهم ثابت على نفس الطعم من سنين. اللحم يستوي من غير ما ينشف، والأرز ريحته زعفران واضحة.»</p>
+        <footer><span class="av">ع</span><span><b>عبدالعزيز الشمري</b><small>زائر من 2019</small></span></footer>
+      </article>
+      <article class="rev rv">
+        <div class="stars" aria-label="خمس نجوم"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.3 6.9.9-5 4.8 1.3 6.8L12 17.6 5.9 20.8 7.2 14l-5-4.8 6.9-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.3 6.9.9-5 4.8 1.3 6.8L12 17.6 5.9 20.8 7.2 14l-5-4.8 6.9-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.3 6.9.9-5 4.8 1.3 6.8L12 17.6 5.9 20.8 7.2 14l-5-4.8 6.9-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.3 6.9.9-5 4.8 1.3 6.8L12 17.6 5.9 20.8 7.2 14l-5-4.8 6.9-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.3 6.9.9-5 4.8 1.3 6.8L12 17.6 5.9 20.8 7.2 14l-5-4.8 6.9-.9z"/></svg></div>
+        <p>«حجزنا جلسة عائلية، والخدمة كانت سريعة والجو هادي. المظبي هو اللي رجعنا مرة ثانية.»</p>
+        <footer><span class="av">ن</span><span><b>نورة القحطاني</b><small>زيارة عائلية</small></span></footer>
+      </article>
+      <article class="rev rv">
+        <div class="stars" aria-label="خمس نجوم"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.3 6.9.9-5 4.8 1.3 6.8L12 17.6 5.9 20.8 7.2 14l-5-4.8 6.9-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.3 6.9.9-5 4.8 1.3 6.8L12 17.6 5.9 20.8 7.2 14l-5-4.8 6.9-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.3 6.9.9-5 4.8 1.3 6.8L12 17.6 5.9 20.8 7.2 14l-5-4.8 6.9-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.3 6.9.9-5 4.8 1.3 6.8L12 17.6 5.9 20.8 7.2 14l-5-4.8 6.9-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.3 6.9.9-5 4.8 1.3 6.8L12 17.6 5.9 20.8 7.2 14l-5-4.8 6.9-.9z"/></svg></div>
+        <p>«طلبت توصيل للمكتب في العليا، وصل ساخن والتغليف مرتب. أسعارهم معقولة مقابل الكمية.»</p>
+        <footer><span class="av">م</span><span><b>محمد الدوسري</b><small>طلب توصيل</small></span></footer>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="visit">
+  <div class="wrap">
+    <div class="contact-grid">
+      <div class="rv">
+        <span class="eyebrow">الموقع والتواصل</span>
+        <h2 style="font-size:clamp(26px,4.4vw,40px);margin-top:12px">تعال لنا في الملقا</h2>
+        <p class="muted" style="margin-top:14px;max-width:44ch">حجز الطاولات مفتوح يوميًا، والجلسات العائلية تُحجز قبلها بيوم في الويكند.</p>
+        <div class="info-list">
+          <div>
+            <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 21s-7-4.4-7-10a7 7 0 0114 0c0 5.6-7 10-7 10z"/><circle cx="12" cy="10.5" r="2.5"/></svg></span>
+            <div>
+              <h4>العنوان</h4>
+              <p>طريق الأمير محمد بن سلمان، حي الملقا، الرياض<br>بجوار مجمع الملقا التجاري، مواقف مجانية</p>
+            </div>
+          </div>
+          <div>
+            <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>
+            <div>
+              <h4>أوقات العمل</h4>
+              <div class="hours">
+                <span>السبت إلى الخميس</span><b>12:00 م إلى 1:00 ص</b>
+                <span>الجمعة</span><b>1:30 م إلى 1:00 ص</b>
+                <span>التوصيل</span><b>1:00 م إلى 12:00 ص</b>
+              </div>
+            </div>
+          </div>
+          <div>
+            <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M20 12a8 8 0 10-3.2 6.4L21 20l-1.2-4.2A7.9 7.9 0 0020 12z"/></svg></span>
+            <div>
+              <h4>واتساب الحجز</h4>
+              <p>050 000 0000<br><span style="font-size:12px;color:var(--mut2)">رقم تجريبي للعرض</span></p>
+            </div>
+          </div>
+        </div>
+        <div class="wa-row">
+          <button class="wa-btn" data-demo="واتساب متاح في النسخة الكاملة">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm0 2a8 8 0 016.4 12.8l.7 2.5-2.6-.7A8 8 0 1112 4zm-3 4c-.3 0-.7.1-.9.5-.3.4-.8 1-.8 2s.7 2 .8 2.2c.1.2 1.4 2.3 3.5 3.2 1.7.7 2.1.6 2.5.5.4 0 1.2-.5 1.4-1 .2-.5.2-.9.1-1l-1.4-.7c-.2-.1-.4 0-.5.1l-.6.7c-.1.1-.3.2-.5.1-.2-.1-.9-.3-1.7-1.1-.6-.6-1-1.3-1.1-1.5-.1-.2 0-.3.1-.4l.4-.5c.1-.1.1-.2 0-.4l-.6-1.4c-.1-.2-.2-.2-.3-.2z"/></svg>
+            راسلنا على واتساب
+          </button>
+          <button class="btn btn-line" data-demo="الاتجاهات متاحة في النسخة الكاملة">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2l9 9-9 11-9-11z"/></svg>
+            الاتجاهات
+          </button>
+        </div>
+        <div class="map-card">
+          <div class="map-canvas" role="img" aria-label="خريطة توضح موقع المطعم في حي الملقا بالرياض">
+            <img src="https://tile.openstreetmap.org/14/10311/7028.png" alt="" loading="lazy" width="256" height="256">
+            <img src="https://tile.openstreetmap.org/14/10312/7028.png" alt="" loading="lazy" width="256" height="256">
+            <img src="https://tile.openstreetmap.org/14/10313/7028.png" alt="" loading="lazy" width="256" height="256">
+            <img src="https://tile.openstreetmap.org/14/10311/7029.png" alt="" loading="lazy" width="256" height="256">
+            <img src="https://tile.openstreetmap.org/14/10312/7029.png" alt="" loading="lazy" width="256" height="256">
+            <img src="https://tile.openstreetmap.org/14/10313/7029.png" alt="" loading="lazy" width="256" height="256">
+            <span class="map-pin" aria-hidden="true"></span>
+            <span class="map-label">بيت المندي</span>
+          </div>
+          <div class="map-foot">
+            <span>حي الملقا · الرياض · الخريطة: مساهمو خريطة الشارع المفتوح</span>
+            <button data-demo="الاتجاهات متاحة في النسخة الكاملة">افتح الخريطة</button>
+          </div>
+        </div>
+      </div>
+      <div class="form-card rv">
+        <h3>احجز طاولة</h3>
+        <p class="hint">اكتب بياناتك ونأكد لك الحجز على واتساب في نفس اليوم.</p>
+        <div class="demo-note">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16h.01"/></svg>
+          <span>دي نسخة تجريبية للعرض — الفورم مش بيبعت بيانات فعلية.</span>
+        </div>
+        <form id="demoForm" novalidate>
+          <div class="field"><label for="f-name">الاسم</label><input id="f-name" type="text" placeholder="مثال: عبدالله العتيبي" disabled></div>
+          <div class="field"><label for="f-phone">رقم الجوال</label><input id="f-phone" type="tel" placeholder="05X XXX XXXX" disabled></div>
+          <div class="field"><label for="f-guests">عدد الأشخاص</label>
+            <select id="f-guests" disabled><option>شخصان</option><option>٣ أشخاص</option><option>٤ إلى ٦</option><option>أكثر من ٦</option></select>
+          </div>
+          <div class="field"><label for="f-time">الوقت المناسب</label>
+            <select id="f-time" disabled><option>الغداء</option><option>العشاء</option><option>بعد منتصف الليل</option></select>
+          </div>
+          <button class="btn btn-gold" type="submit" style="width:100%;margin-top:6px">ابعت طلب الحجز</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-top">
+      <div>
+        <a class="brand" href="#top" aria-label="بيت المندي">
+          <span class="mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#14110A" stroke-width="2" stroke-linecap="round"><path d="M4 19h16M6 19c0-4 2.7-7 6-7s6 3 6 7"/><path d="M12 8V5"/><circle cx="12" cy="3.6" r="1.4" fill="#14110A" stroke="none"/></svg></span>
+          <span><b>بيت المندي</b><small>مندي ومشاوي على الأصول</small></span>
+        </a>
+        <p class="muted" style="font-size:13.5px;margin-top:12px;max-width:30ch">مطعم مندي ومشاوي في حي الملقا بالرياض، جلسات عائلية وتوصيل داخل المدينة.</p>
+      </div>
+      <nav class="foot-nav" aria-label="روابط">
+        <a href="#story">قصتنا</a>
+        <a href="#menu">المنيو</a>
+        <a href="#gallery">المعرض</a>
+        <a href="#reviews">آراء الضيوف</a>
+        <a href="#visit">الموقع</a>
+      </nav>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 بيت المندي · جميع الحقوق محفوظة</span>
+      <span>نموذج تصميم من الحريفة · نسخة تجريبية للعرض</span>
+    </div>
+  </div>
+</footer>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="صورة من المعرض">
+  <button class="lb-close" id="lbClose" aria-label="إغلاق">×</button>
+  <img id="lbImg" src="" alt="">
+</div>
+<div class="toast" id="toast" aria-live="polite"><div>دي نسخة تجريبية للعرض</div></div>
+<script>
+(function(){
+  "use strict";
+  var $=function(s,c){return (c||document).querySelector(s)},
+      $$=function(s,c){return Array.prototype.slice.call((c||document).querySelectorAll(s))};
+
+  /* header + drawer */
+  var top=$('#top'), burger=$('#burger'), body=document.body;
+  function onScroll(){ top.classList.toggle('stuck', window.scrollY>18); }
+  onScroll(); window.addEventListener('scroll', onScroll, {passive:true});
+  if(burger){
+    burger.addEventListener('click', function(){
+      var open=body.classList.toggle('menu-open');
+      burger.setAttribute('aria-expanded', open?'true':'false');
+    });
+    $$('#drawer a, #drawer .btn').forEach(function(el){
+      el.addEventListener('click', function(){ body.classList.remove('menu-open'); burger.setAttribute('aria-expanded','false'); });
+    });
+  }
+
+  /* demo toast */
+  var toast=$('#toast'), tt;
+  function say(msg){
+    toast.firstElementChild.textContent = msg || 'دي نسخة تجريبية للعرض';
+    toast.classList.add('on');
+    clearTimeout(tt); tt=setTimeout(function(){ toast.classList.remove('on'); }, 2600);
+  }
+  $$('[data-demo]').forEach(function(b){
+    b.addEventListener('click', function(e){ e.preventDefault(); say('دي نسخة تجريبية للعرض'); });
+  });
+  var form=$('#demoForm');
+  if(form){ form.addEventListener('submit', function(e){ e.preventDefault(); say('دي نسخة تجريبية للعرض — الفورم مش بيبعت بيانات'); }); }
+
+  /* reveal */
+  var rv=$$('.rv');
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(en){
+      en.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
+    },{rootMargin:'0px 0px -8% 0px',threshold:.12});
+    rv.forEach(function(el){ io.observe(el); });
+  } else { rv.forEach(function(el){ el.classList.add('in'); }); }
+
+  /* menu */
+  var MENU={
+    'المندي والمظبي':[
+      {n:'مندي لحم (فخذ)',d:'لحم غنم يطبخ على الحجر أربع ساعات مع أرز بسمتي بالزعفران',p:145,tag:'الأكثر طلبًا'},
+      {n:'مندي دجاج',d:'نص دجاج مع أرز معطّر وصوص الدقوس',p:65},
+      {n:'مظبي لحم',d:'قطعة غنم على الفحم مع الأرز والمقبلات',p:155,tag:'توصية الشيف'},
+      {n:'حنيذ غنم',d:'لحم مطبوخ في التنور ببطء، يقدّم مع المرق والأرز',p:175},
+      {n:'كبسة دجاج',d:'أرز بسمتي بالبهارات مع دجاج كامل',p:60},
+      {n:'كبسة لحم',d:'كبسة لحم تقليدية مع الزبيب والمكسرات',p:135}
+    ],
+    'المشاوي':[
+      {n:'مشاوي مشكلة',d:'كباب لحم، شيش طاووق، وريش غنم مع خضار مشوي',p:120,tag:'الأكثر طلبًا'},
+      {n:'كباب لحم',d:'لحم مفروم طازج على الفحم مع خبز تميس',p:85},
+      {n:'شيش طاووق',d:'قطع دجاج متبّلة بالزبادي والليمون',p:70},
+      {n:'ريش غنم',d:'ريش مشوية على الفحم مع صوص الثوم',p:165},
+      {n:'كبدة مشوية',d:'كبدة طازجة يوميًا مع الليمون والفلفل',p:55},
+      {n:'دجاج مشوي نص',d:'دجاج مشوي بالتوابل مع أرز أو خبز',p:75}
+    ],
+    'المقبلات والشوربة':[
+      {n:'جريش',d:'جريش قمح على الطريقة السعودية مع السمن',p:25},
+      {n:'مرقوق',d:'مرقوق خضار ولحم في مرق غني',p:30},
+      {n:'شوربة عدس',d:'عدس بالليمون والكمون، تقدّم ساخنة',p:18},
+      {n:'سلطة فتوش',d:'خضار طازجة مع خبز محمّص ودبس الرمان',p:20},
+      {n:'حمص بالطحينة',d:'حمص كريمي مع زيت زيتون',p:18},
+      {n:'خبز تميس',d:'خبز طازج من الفرن، يُطلب ساخن',p:8}
+    ],
+    'الحلويات والقهوة':[
+      {n:'قهوة عربية (دلة)',d:'قهوة بالزعفران والهيل تقدّم مع التمر',p:25,tag:'مع كل جلسة'},
+      {n:'شاي بالنعناع',d:'شاي أحمر طازج مع نعناع بلدي',p:12},
+      {n:'لقيمات',d:'لقيمات مقرمشة مع دبس التمر',p:20},
+      {n:'كليجا',d:'كليجا القصيم بالعسل والهيل',p:25},
+      {n:'تمر بالسمن',d:'تمر سكري مع سمن بري ولوز',p:30},
+      {n:'كنافة بالقشطة',d:'كنافة طازجة تقدّم ساخنة',p:28}
+    ]
+  };
+  var tabsEl=$('#tabs'), gridEl=$('#menuGrid');
+  function render(cat){
+    var items=MENU[cat]||[];
+    gridEl.innerHTML=items.map(function(it){
+      return '<div class="dish">'+
+        '<h3>'+it.n+(it.tag?'<span class="tag">'+it.tag+'</span>':'')+'</h3>'+
+        '<div class="price">'+it.p+'<small>ريال</small></div>'+
+        '<p>'+it.d+'</p>'+
+      '</div>';
+    }).join('');
+  }
+  if(tabsEl && gridEl){
+    Object.keys(MENU).forEach(function(cat,i){
+      var b=document.createElement('button');
+      b.type='button'; b.textContent=cat; b.setAttribute('role','tab');
+      b.setAttribute('aria-selected', i===0?'true':'false');
+      b.addEventListener('click', function(){
+        $$('button',tabsEl).forEach(function(x){ x.setAttribute('aria-selected','false'); });
+        b.setAttribute('aria-selected','true');
+        render(cat);
+      });
+      tabsEl.appendChild(b);
+    });
+    render(Object.keys(MENU)[0]);
+  }
+
+  /* gallery lightbox */
+  var lb=$('#lb'), lbImg=$('#lbImg'), lbClose=$('#lbClose');
+  $$('.gal button').forEach(function(b){
+    b.addEventListener('click', function(){
+      lbImg.src=b.getAttribute('data-full');
+      lbImg.alt=$('img',b)?$('img',b).alt:'';
+      lb.classList.add('on');
+    });
+  });
+  function closeLb(){ lb.classList.remove('on'); }
+  if(lbClose) lbClose.addEventListener('click', closeLb);
+  if(lb) lb.addEventListener('click', function(e){ if(e.target===lb) closeLb(); });
+  document.addEventListener('keydown', function(e){ if(e.key==='Escape') closeLb(); });
+
+  /* smooth anchors under fixed header */
+  $$('a[href^="#"]').forEach(function(a){
+    a.addEventListener('click', function(e){
+      var id=a.getAttribute('href');
+      if(id.length<2) return;
+      var el=document.querySelector(id);
+      if(!el) return;
+      e.preventDefault();
+      var y=el.getBoundingClientRect().top+window.pageYOffset-70;
+      window.scrollTo({top:y, behavior:'smooth'});
+    });
+  });
+})();
+</script>
+</body>
+</html>
