@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Northside Barber Co. | Cuts, fades and beard work</title>
+<meta name="description" content="Walk ins welcome. Skin fades, scissor cuts, beard shaping and hot towel shaves. Book online in 30 seconds.">
+<style>
+:root{--ink:#101014;--ink2:#3b3b44;--muted:#6d6d78;--line:#e7e5e2;--bg:#fbfaf8;--brand:#1b1b1f;--gold:#c9a227;--cream:#f3efe7}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;line-height:1.55;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}a{color:inherit}
+.wrap{max-width:1140px;margin:0 auto;padding:0 20px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 24px;border-radius:6px;font-weight:700;text-decoration:none;font-size:15px;border:1px solid transparent;letter-spacing:.01em}
+.btn-p{background:var(--brand);color:#fff}.btn-p:hover{background:#000}
+.btn-o{border-color:#cfcbc4;color:var(--ink);background:transparent}
+header{position:sticky;top:0;z-index:20;background:rgba(251,250,248,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:70px}
+.logo{font-weight:800;letter-spacing:.14em;text-transform:uppercase;font-size:15px;text-decoration:none}
+.logo span{color:var(--gold)}
+.nav nav{display:none;gap:26px;font-size:14px;text-transform:uppercase;letter-spacing:.08em;color:var(--ink2)}
+@media(min-width:880px){.nav nav{display:flex}}
+.nav nav a{text-decoration:none}.nav nav a:hover{color:#000}
+.hero{display:grid;grid-template-columns:1fr;background:#111}
+@media(min-width:900px){.hero{grid-template-columns:1.02fr .98fr}}
+.hero .copy{padding:56px 24px 52px;color:#fff;display:flex;flex-direction:column;justify-content:center}
+@media(min-width:900px){.hero .copy{padding:96px 56px 96px 0;max-width:640px;margin-left:auto}}
+.kicker{font-size:12.5px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);font-weight:700;margin-bottom:18px}
+h1{font-size:clamp(36px,5.6vw,60px);line-height:1.02;letter-spacing:-.02em;margin:0 0 18px;font-weight:800}
+.hero p{color:#c9c6c1;font-size:clamp(15.5px,1.7vw,18px);max-width:32em;margin:0 0 28px}
+.hero .cta{display:flex;flex-wrap:wrap;gap:12px}
+.hero .btn-o{border-color:#3a3a40;color:#fff}
+.hero .btn-p{background:var(--gold);color:#111}
+.hero-img{position:relative;min-height:340px;background:#000}
+.hero-img img{width:100%;height:100%;object-fit:cover;min-height:340px;opacity:.92}
+.badges{display:flex;flex-wrap:wrap;gap:26px;margin-top:34px;padding-top:24px;border-top:1px solid rgba(255,255,255,.14);font-size:13px;color:#a9a5a0}
+.badges b{display:block;color:#fff;font-size:19px;letter-spacing:-.01em}
+section{padding:66px 0}
+@media(min-width:900px){section{padding:88px 0}}
+h2{font-size:clamp(26px,3.4vw,38px);letter-spacing:-.02em;margin:0 0 8px;line-height:1.12}
+.sub{color:var(--ink2);margin:0 0 34px;max-width:38em}
+.prices{display:grid;gap:0;border-top:1px solid var(--line)}
+.price{display:flex;justify-content:space-between;align-items:baseline;gap:18px;padding:18px 4px;border-bottom:1px solid var(--line)}
+.price h3{margin:0 0 2px;font-size:16.5px;letter-spacing:-.01em}
+.price p{margin:0;font-size:14px;color:var(--muted)}
+.price b{font-size:18px;white-space:nowrap;letter-spacing:-.01em}
+@media(min-width:820px){.prices{grid-template-columns:1fr 1fr;column-gap:56px;border-top:0}.price{border-top:1px solid var(--line)}}
+.gal{display:grid;gap:12px;grid-template-columns:1fr 1fr}
+@media(min-width:820px){.gal{grid-template-columns:repeat(4,1fr)}.gal a:first-child{grid-column:span 2;grid-row:span 2}}
+.gal a{position:relative;border-radius:10px;overflow:hidden;background:#eae7e1}
+.gal img{width:100%;height:100%;object-fit:cover;aspect-ratio:1/1;transition:.4s}
+.gal a:hover img{transform:scale(1.04)}
+.cream{background:var(--cream);border-top:1px solid #e6dfd2;border-bottom:1px solid #e6dfd2}
+.team{display:grid;gap:20px;grid-template-columns:1fr}
+@media(min-width:820px){.team{grid-template-columns:repeat(3,1fr)}}
+.m{border:1px solid #e2dbcd;background:#fff;border-radius:12px;padding:24px}
+.m h3{margin:0 0 4px;font-size:17px}
+.m span{font-size:13px;text-transform:uppercase;letter-spacing:.1em;color:var(--gold);font-weight:700}
+.m p{margin:12px 0 0;color:var(--muted);font-size:14.5px}
+.split{display:grid;gap:34px;grid-template-columns:1fr}
+@media(min-width:900px){.split{grid-template-columns:1fr 1fr;gap:60px;align-items:start}}
+.book{background:#111;color:#fff;border-radius:14px;padding:32px}
+.book h2{color:#fff;margin-bottom:14px}
+.book p{color:#b3afaa;margin:0 0 22px}
+.row{display:flex;justify-content:space-between;gap:16px;padding:14px 0;border-bottom:1px solid rgba(255,255,255,.12);font-size:14.5px}
+.row span{color:#918d88}.row:last-of-type{border-bottom:0}
+.book .btn{width:100%;margin-top:22px}
+.info .box{border:1px solid var(--line);border-radius:12px;padding:24px;margin-bottom:16px;background:#fff}
+.info h3{margin:0 0 8px;font-size:16px}
+.info p,.info li{color:var(--ink2);font-size:14.5px;margin:0}
+.info ul{margin:0;padding-left:18px}
+footer{background:#0d0d10;color:#8d8a86;padding:44px 0 32px;font-size:14px}
+footer b{color:#fff}
+.fgrid{display:flex;flex-wrap:wrap;gap:26px;justify-content:space-between}
+.note{margin-top:24px;padding-top:20px;border-top:1px solid rgba(255,255,255,.1);font-size:12.5px;color:#6f6c68}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="#top">Northside <span>Barber</span> Co.</a>
+    <nav>
+      <a href="#prices">Prices</a>
+      <a href="#work">Our work</a>
+      <a href="#team">Barbers</a>
+      <a href="#book">Book</a>
+    </nav>
+    <a class="btn btn-p" href="#book" style="padding:11px 18px;font-size:14px">Book now</a>
+  </div>
+</header>
+
+<main id="top">
+  <div class="hero">
+    <div class="copy">
+      <div class="kicker">Walk ins welcome</div>
+      <h1>Sharp cuts. No waiting around.</h1>
+      <p>Skin fades, scissor cuts, beard work and hot towel shaves. Six chairs, four barbers, and a booking page that takes 30 seconds.</p>
+      <div class="cta">
+        <a class="btn btn-p" href="#book">Book a chair</a>
+        <a class="btn btn-o" href="tel:+15550184420">Call (555) 018-4420</a>
+      </div>
+      <div class="badges">
+        <div><b>4.9</b>312 reviews</div>
+        <div><b>25 min</b>average cut</div>
+        <div><b>7 days</b>open a week</div>
+      </div>
+    </div>
+    <div class="hero-img">
+      <img src="https://ziadassy.github.io/shop-sites/img-barber-hero.jpg" alt="Barbershop chair and mirror">
+    </div>
+  </div>
+
+  <section id="prices">
+    <div class="wrap">
+      <h2>Prices</h2>
+      <p class="sub">Cash or card. Student price on weekdays before 4pm.</p>
+      <div class="prices">
+        <div class="price"><div><h3>Skin fade</h3><p>Clipper fade, sharp line up</p></div><b>$35</b></div>
+        <div class="price"><div><h3>Scissor cut</h3><p>Longer styles, dry finish</p></div><b>$40</b></div>
+        <div class="price"><div><h3>Cut and beard</h3><p>Full cut plus beard shape</p></div><b>$55</b></div>
+        <div class="price"><div><h3>Beard trim</h3><p>Shape, line and oil</p></div><b>$20</b></div>
+        <div class="price"><div><h3>Hot towel shave</h3><p>Straight razor, 40 minutes</p></div><b>$30</b></div>
+        <div class="price"><div><h3>Kids cut</h3><p>Under 12, any style</p></div><b>$22</b></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cream" id="work">
+    <div class="wrap">
+      <h2>Recent work</h2>
+      <p class="sub">A few cuts from the chairs this month.</p>
+      <div class="gal">
+        <a href="#work"><img src="https://ziadassy.github.io/shop-sites/img-barber-1.jpg" alt="Fade"></a>
+        <a href="#work"><img src="https://ziadassy.github.io/shop-sites/img-barber-2.jpg" alt="Scissor cut"></a>
+        <a href="#work"><img src="https://ziadassy.github.io/shop-sites/img-barber-3.jpg" alt="Beard trim"></a>
+        <a href="#work"><img src="https://ziadassy.github.io/shop-sites/img-barber-4.jpg" alt="Cut and beard"></a>
+        <a href="#work"><img src="https://ziadassy.github.io/shop-sites/img-barber-5.jpg" alt="Line up"></a>
+      </div>
+    </div>
+  </section>
+
+  <section id="team">
+    <div class="wrap">
+      <h2>The chairs</h2>
+      <p class="sub">Pick a barber when you book, or take whoever is free.</p>
+      <div class="team">
+        <div class="m"><span>Owner</span><h3>Sam</h3><p>Twenty years behind the chair. Fades, classic scissor work, and the beard guys ask for by name.</p></div>
+        <div class="m"><span>Barber</span><h3>Rae</h3><p>Textured crops, curly hair, and kids who hate haircuts. Quick with a clipper over comb.</p></div>
+        <div class="m"><span>Barber</span><h3>Lou</h3><p>Straight razor shaves and sharp line ups. Ask for the hot towel.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cream" id="book">
+    <div class="wrap split">
+      <div class="book">
+        <h2>Book a chair</h2>
+        <p>Pick a time and a barber. You get a text when it is confirmed.</p>
+        <div class="row"><span>Phone</span><b>(555) 018-4420</b></div>
+        <div class="row"><span>Email</span><b>hello@northsidebarber.example</b></div>
+        <div class="row"><span>Address</span><b>48 North Street</b></div>
+        <div class="row"><span>Hours</span><b>Mon to Sat 9 to 7, Sun 10 to 4</b></div>
+        <a class="btn btn-p" href="mailto:hello@northsidebarber.example?subject=Booking%20request">Book by email</a>
+      </div>
+      <div class="info">
+        <div class="box"><h3>Walk ins</h3><p>We keep two chairs open for walk ins every day. Weekends fill up by noon, so booking is safer.</p></div>
+        <div class="box"><h3>Late arrivals</h3><p>Ten minutes late and we may need to move you to the next slot. Call and we will do what we can.</p></div>
+        <div class="box"><h3>Gift cards</h3><p>Any amount, valid for twelve months. Ask at the counter or send us an email.</p></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="fgrid">
+      <div><b>Northside Barber Co.</b><br>48 North Street</div>
+      <div>(555) 018-4420<br>hello@northsidebarber.example</div>
+      <div>Mon to Sat 9 to 7<br>Sun 10 to 4</div>
+    </div>
+    <div class="note">Sample one page website built as a demo. Name, prices and photos are placeholders.</div>
+  </div>
+</footer>
+</body>
+</html>
