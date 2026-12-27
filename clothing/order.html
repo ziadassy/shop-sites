@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>تأكيد الطلب | خيط</title>
+<meta name="description" content="رقم الأوردر وحالة الطلب.">
+<meta name="theme-color" content="#1d1a17">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; script-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231d1a17'/%3E%3Ctext x='16' y='22' font-family='sans-serif' font-size='15' font-weight='bold' fill='%23f6efe4' text-anchor='middle'%3E%D8%AE%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/base.css">
+<link rel="stylesheet" href="../assets/cloth.css">
+</head>
+<body data-open-from="10" data-open-to="22">
+<a class="skip" href="#main">تخطى للمحتوى</a>
+<div class="demo-flag">نسخة <b>ديمو</b> — الأوردرات بتتحفظ على الجهاز ده بس. النسخة الحقيقية بتحفظها في قاعدة بيانات على السيرفر.</div>
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="index.html">
+      <span class="mark">خ</span>
+      <span class="btext">خيط<small>ملابس أساسية</small></span>
+    </a>
+    <nav class="main-nav" aria-label="القائمة الرئيسية"><ul><li><a href="index.html">الرئيسية</a></li><li><a href="shop.html">المتجر</a></li><li><a href="about.html">عن خيط</a></li><li><a href="track.html">تتبع الطلب</a></li><li><a href="contact.html">تواصل</a></li></ul></nav>
+    <div class="head-actions">
+      <a class="cart-btn" href="cart.html"><span aria-hidden="true">🛍</span><span>السلة</span><span class="cart-count" data-cart-count hidden>0</span></a>
+      <button class="hamburger" type="button" aria-label="افتح القائمة" aria-expanded="false"><span></span></button>
+    </div>
+  </div>
+</header>
+<main id="main">
+
+<section class="section tight">
+  <div class="wrap">
+    <nav class="crumbs"><a href="index.html">الرئيسية</a><span>تأكيد الطلب</span></nav>
+    <div class="sec-head"><span class="kicker">تم</span><h2>طلبك اتسجل</h2>
+      <p>احتفظ برقم الأوردر — بيه وبالموبايل تقدر تتابع الطلب في أي وقت.</p></div>
+    <div id="order-view"></div>
+    <div class="notice mt-3"><span class="ic">ℹ</span><div><b>ده أوردر ديمو.</b> محفوظ على الجهاز/المتصفح اللي طلبت منه، والتتبع شغال عليه عادي. في نسخة المحل الحقيقية الأوردر بيتحفظ في قاعدة بيانات المحل، وبيوصلك تأكيد على الإيميل أو رسالة.</div></div>
+    <div class="mt-3" style="display:flex;gap:10px;flex-wrap:wrap">
+      <a class="btn" href="shop.html">كمّل تسوق</a>
+      <a class="btn btn-ghost" href="track.html">تتبع الطلب</a>
+    </div>
+  </div>
+</section>
+
+</main>
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <a class="brand" href="index.html"><span class="mark">خ</span>
+          <span class="btext">خيط<small>ملابس أساسية تُلبس كل يوم</small></span></a>
+        <p class="mt-1">12 شارع البطل، الدقي، الجيزة</p>
+        <p>0100 234 5678 · orders@khait.example</p>
+      </div>
+      <div><h4>الصفحات</h4><ul><li><a href="index.html">الرئيسية</a></li><li><a href="shop.html">المتجر</a></li><li><a href="about.html">عن خيط</a></li><li><a href="track.html">تتبع الطلب</a></li><li><a href="contact.html">تواصل</a></li></ul></div>
+      <div><h4>الطلبات</h4><ul>
+        <li><a href="track.html">تتبع طلب</a></li>
+        <li><a href="contact.html">استبدال واسترجاع</a></li>
+        <li><a href="admin.html" rel="nofollow">لوحة المحل</a></li>
+      </ul></div>
+      <div><h4>الشحن</h4><p>شحن لكل المحافظات، ومجاني للأوردر فوق 2,000 ج.م.</p></div>
+    </div>
+    <div class="foot-bottom">
+      <span>© <span data-year>2026</span> خيط — كل الحقوق محفوظة.</span>
+      <span>نموذج تجريبي · بيانات المنتجات توضيحية</span>
+    </div>
+  </div>
+</footer>
+<script src="../assets/shop-api-config.js" defer></script>
+<script src="../assets/orders-api.js" defer></script>
+<script src="../assets/catalog-clothing.js" defer></script>
+<script src="../assets/cloth.js" defer></script>
+</body>
+</html>
