@@ -1,0 +1,27 @@
+:root {
+  --bg: #0b0d0c;
+  --surface: #131714;
+  --surface-2: #1a1f1b;
+  --surface-3: #232a24;
+  --ink: #f2f6f0;
+  --ink-soft: #cfd8cb;
+  --muted: #8f9a8b;
+  --line: #2a322b;
+  --brand: #c6ff3d;
+  --brand-2: #a8e025;
+  --accent: #c6ff3d;
+  --on-brand: #0b0d0c;
+}
+body { background: var(--bg); }
+.site-head { background: color-mix(in srgb, var(--bg) 90%, transparent); }
+.brand .mark { color: #0b0d0c; }
+.btn { color: #0b0d0c; }
+.btn-ghost { color: var(--ink); }
+.btn-ghost.btn-light { color: #0b0d0c; }
+.card-body p { color: var(--muted); }
+.hero::after { background: linear-gradient(180deg, rgba(8,9,8,.35) 0%, rgba(8,9,8,.5) 45%, rgba(8,9,8,.92) 100%); }
+.price { color: var(--ink); }
+.site-foot { background: #070908; }
+.strip .ic, .info-list .ic, .feature-list .ic { color: #0b0d0c; background: var(--brand); border-color: var(--brand); }
+.cta-band { color: #0b0d0c; }
+.cta-band p { color: #0b0d0c; opacity: .8; }
