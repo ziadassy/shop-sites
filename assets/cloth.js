@@ -96,11 +96,11 @@
     var pid = pdp.getAttribute("data-id");
     var product = C.products[pid];
     var state = { size: product.sizes[0], color: product.colors[0][0] };
-    var garment = $("#garment-shape path");
+    var garment = $$("#garment-shape .g-body");
     var media = $(".pdp-media");
 
     function paint(colorHex) {
-      if (garment) garment.setAttribute("fill", colorHex);
+      garment.forEach(function (el) { el.setAttribute("fill", colorHex); });
       if (media) media.style.background = "rgba(" + hexRgb(colorHex) + ",.16)";
     }
     function hexRgb(h) {
