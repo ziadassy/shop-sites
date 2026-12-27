@@ -1,0 +1,15 @@
+:root {
+  --bg: #fbf7f1;
+  --surface: #ffffff;
+  --surface-2: #f3e9dc;
+  --surface-3: #e7d8c4;
+  --ink: #1f1710;
+  --ink-soft: #4a3b2e;
+  --muted: #7d6a58;
+  --line: #e6d9c7;
+  --brand: #6b3f23;
+  --brand-2: #522f1a;
+  --accent: #c08a4e;
+  --on-brand: #ffffff;
+}
+.brand .mark { border-radius: 50%; font-family: Georgia, serif; }
