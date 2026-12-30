@@ -8,6 +8,19 @@ function money(v){return v.toLocaleString('en-US')+' ج.م';}
 function toast(t){var el=document.querySelector('.toast');if(!el)return;el.textContent=t;el.setAttribute('data-show','true');clearTimeout(window.__t);window.__t=setTimeout(function(){el.setAttribute('data-show','false');},2200);}
 document.addEventListener('DOMContentLoaded',function(){
   paintCount();
+  /* theme */
+  var tb=document.getElementById('theme');
+  if(tb){
+    function cur(){return document.documentElement.getAttribute('data-theme')==='dark';}
+    function paint(){tb.setAttribute('aria-pressed',cur()?'true':'false');tb.setAttribute('aria-label',cur()?'الوضع النهاري':'الوضع الليلي');}
+    paint();
+    tb.addEventListener('click',function(){
+      var next=cur()?'light':'dark';
+      document.documentElement.setAttribute('data-theme',next);
+      try{localStorage.setItem('khyat-theme',next);}catch(e){}
+      paint();
+    });
+  }
   var nav=document.getElementById('nav'),b=document.getElementById('burger');
   if(b&&nav){b.addEventListener('click',function(){var o=b.getAttribute('aria-expanded')==='true';b.setAttribute('aria-expanded',o?'false':'true');nav.setAttribute('data-open',o?'false':'true');});}
   /* filter */
