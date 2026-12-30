@@ -112,16 +112,48 @@ document.addEventListener('DOMContentLoaded',function(){
       var c=readCart();if(!c.length){err.textContent='السلة فاضية.';return;}
       var sub=c.reduce(function(s,i){return s+i.price*i.q;},0);
       var ship=ful==='pickup'?0:(sub>=1500?0:60);
-      var id='KHY-'+String(Date.now()).slice(-6);
-      var order={id:id,at:new Date().toISOString(),name:name,phone:phone,ful:ful,address:addr,pay:'cash',items:c,total:sub+ship,status:'pending'};
-      try{var all=JSON.parse(localStorage.getItem('khyat-orders')||'[]');all.unshift(order);localStorage.setItem('khyat-orders',JSON.stringify(all));}catch(e){}
-      writeCart([]);
-      co.innerHTML='<div class="summary"><h2 style="font-size:1.3rem">تم استلام طلبك</h2>'+
-        '<p style="margin-top:10px">رقم الطلب <b>'+id+'</b>. هنكلمك على '+phone+' لتأكيد الطلب، والتوصيل في 48 ساعة.</p>'+
-        '<p style="margin-top:10px" class="muted">الدفع: كاش عند الاستلام · '+(ful==='pickup'?'استلام من الفرع':'توصيل')+'</p>'+
-        '<p style="margin-top:16px"><a class="btn btn-primary" href="shop.html">كمّل تسوق</a> <a class="btn btn-ghost" href="account.html">طلباتي</a></p></div>';
-      sum.innerHTML='';
-      toast('تم استلام الطلب');
+      var total=sub+ship;
+      var hp=co.elements.hp?co.elements.hp.value:'';
+      if(hp){err.textContent='مشكلة في الطلب.';return;}
+      var d=new Date();
+      var ref='KHY-'+String(d.getFullYear()).slice(2)+String(d.getMonth()+1).padStart(2,'0')+String(d.getDate()).padStart(2,'0')+'-'+String(Math.floor(Math.random()*9000)+1000);
+      var SUPA='https://itovzyikmqnymswrqfij.supabase.co';
+      var SKEY='eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Iml0b3Z6eWlrbXFueW1zd3JxZmlqIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTg2NTQ0NjksImV4cCI6MjExNDIzMDQ2OX0.uJWl2I6AwcVbLR2C_b10pO0IMlSgLE9wccQNwE7B50U';
+      var hdr={apikey:SKEY,Authorization:'Bearer '+SKEY,'Content-Type':'application/json',Prefer:'return=minimal'};
+      var PROD={};
+      var btn=co.querySelector('button[type=submit]');
+      if(btn){btn.disabled=true;btn.textContent='بنسجّل الطلب…';}
+      fetch(SUPA+'/rest/v1/products?select=id,slug&hidden=eq.false',{headers:{apikey:SKEY,Authorization:'Bearer '+SKEY}})
+       .then(function(r){return r.ok?r.json():[];})
+       .catch(function(){return [];})
+       .then(function(list){ (list||[]).forEach(function(p){PROD[p.slug]=p.id;});
+      var oid=(window.crypto&&crypto.randomUUID)?crypto.randomUUID():('xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx'.replace(/[xy]/g,function(c){var r=Math.random()*16|0;return (c==='x'?r:(r&0x3|0x8)).toString(16);}));
+      return fetch(SUPA+'/rest/v1/orders',{method:'POST',headers:hdr,body:JSON.stringify({
+        id:oid,ref:ref,customer_name:name,customer_phone:phone,fulfilment:ful,
+        address:(ful==='pickup'?null:addr),payment:'cash',note:(co.elements.note?co.elements.note.value.trim():null),
+        status:'new',total:total
+      })}).then(function(r){
+        if(!r.ok) return r.json().then(function(j){throw new Error(j.message||'فشل تسجيل الطلب');});
+        return r.json();
+      }).then(function(){
+        var items=c.map(function(i){return {order_id:oid,product_id:PROD[i.id]||null,name:i.name,size:i.size,qty:i.q,price:i.price};});
+        return fetch(SUPA+'/rest/v1/order_items',{method:'POST',headers:{apikey:SKEY,Authorization:'Bearer '+SKEY,'Content-Type':'application/json'},body:JSON.stringify(items)}).then(function(r2){
+          if(!r2.ok) throw new Error('فشل تسجيل الأصناف');
+          return {oid:oid};
+        });
+      });}).then(function(res){
+        try{var all=JSON.parse(localStorage.getItem('khyat-orders')||'[]');all.unshift({id:ref,at:d.toISOString(),name:name,phone:phone,ful:ful,address:addr,pay:'cash',items:c,total:total,status:'new'});localStorage.setItem('khyat-orders',JSON.stringify(all));}catch(e){}
+        writeCart([]);
+        co.innerHTML='<div class="summary"><h2 style="font-size:1.3rem">تم استلام طلبك</h2>'+
+          '<p style="margin-top:10px">رقم الطلب <b>'+ref+'</b>. الطلب وصل للمحل، وهنكلمك على '+phone+' لتأكيده.</p>'+
+          '<p style="margin-top:10px" class="muted">الدفع: كاش عند الاستلام · '+(ful==='pickup'?'استلام من الفرع':'توصيل')+'</p>'+
+          '<p style="margin-top:16px"><a class="btn btn-primary" href="shop.html">كمّل تسوق</a> <a class="btn btn-ghost" href="account.html">طلباتي</a></p></div>';
+        sum.innerHTML='';
+        toast('تم استلام الطلب');
+      }).catch(function(ex){
+        err.textContent='مش قادر أسجّل الطلب دلوقتي. جرّب تاني أو كلّمنا. ('+(ex.message||'')+')';
+        if(btn){btn.disabled=false;btn.textContent='تأكيد الطلب';}
+      });
     });
   }
   var ob=document.getElementById('orders');
