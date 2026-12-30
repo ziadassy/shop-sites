@@ -1,0 +1,422 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Galaxy Gym | جيم في الهرم</title>
+<meta name="description" content="Galaxy Gym في الهرم – الجيزة: حديد وكارديو وأجهزة كاملة على دورين، وحصص كروس فيت وبوكسينج كل يوم. باقات من غير عقود طويلة، ومدرب شخصي لو محتاج حد يمشي معاك خطوة بخطوة.">
+<meta name="theme-color" content="#0a0c0a">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2064%2064%27%3E%3Crect%20width%3D%2764%27%20height%3D%2764%27%20rx%3D%2714%27%20fill%3D%27%2523c8ff3d%27%2F%3E%3Ctext%20x%3D%2732%27%20y%3D%2744%27%20font-family%3D%27sans-serif%27%20font-size%3D%2730%27%20font-weight%3D%27bold%27%20fill%3D%27%25230e1405%27%20text-anchor%3D%27middle%27%3EPZ%3C%2Ftext%3E%3C%2Fsvg%3E">
+<link rel="preload" href="/shop-sites/assets/fonts/cairo-arabic.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:'Cairo';font-style:normal;font-weight:200 1000;font-display:optional;
+  src:url(/shop-sites/assets/fonts/cairo-arabic.woff2) format('woff2');
+  unicode-range:U+0600-06FF,U+0750-077F,U+0870-0891,U+0897-08E1,U+08E3-08FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FE74,U+FE76-FEFC;}
+@font-face{font-family:'Cairo';font-style:normal;font-weight:200 1000;font-display:optional;
+  src:url(/shop-sites/assets/fonts/cairo-latin.woff2) format('woff2');
+  unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}
+
+*,*::before,*::after{box-sizing:border-box}
+:root{
+  --bg:#0a0c0a; --surface:#131714; --surface2:#1a201b; --ink:#f1f5ef; --muted:#a7b3a6;
+  --line:#242c25; --accent:#c8ff3d; --accent-ink:#0e1405; --radius:6px;
+  --max:1120px; --pad:20px; --shadow:0 24px 60px -30px rgba(0,0,0,.85)
+}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0; background:var(--bg); color:var(--ink);
+  font-family:'Cairo',system-ui,'Segoe UI',Tahoma,sans-serif;
+  font-size:17px; line-height:1.8; font-weight:400;
+  text-rendering:optimizeLegibility; -webkit-font-smoothing:antialiased;
+  padding-bottom:calc(74px + env(safe-area-inset-bottom));
+}
+h1,h2,h3,h4{margin:0; line-height:1.25; font-weight:800; letter-spacing:-.01em}
+p{margin:0}
+a{color:inherit; text-decoration:none}
+img{display:block; max-width:100%; height:auto}
+ul,ol{margin:0; padding:0; list-style:none}
+:focus-visible{outline:3px solid var(--accent); outline-offset:3px; border-radius:6px}
+.wrap{width:100%; max-width:var(--max); margin-inline:auto; padding-inline:var(--pad)}
+.skip{position:absolute; inset-inline-start:-9999px; top:0; z-index:200; background:var(--accent); color:var(--accent-ink); padding:12px 18px; font-weight:800}
+.skip:focus{inset-inline-start:12px; top:12px}
+.muted{color:var(--muted)}
+.kicker{display:inline-block; color:var(--accent); font-weight:800; font-size:.82rem; letter-spacing:.14em; text-transform:uppercase; margin-bottom:10px}
+.sec-head{max-width:60ch; margin-bottom:28px}
+.sec-head h2{font-size:clamp(1.6rem,4.6vw,2.6rem)}
+.sec-head p{color:var(--muted); margin-top:12px}
+.section{padding-block:clamp(44px,8vw,84px)}
+[id]{scroll-margin-block-start:132px}
+@media (min-width:900px){[id]{scroll-margin-block-start:96px}}
+.section.alt{background:var(--surface)}
+
+/* header */
+.head{position:sticky; top:0; z-index:60; background:color-mix(in srgb,var(--bg) 88%,transparent); backdrop-filter:blur(14px); border-bottom:1px solid var(--line)}
+.head-in{display:flex; flex-wrap:wrap; align-items:center; gap:10px 14px; padding-block:10px}
+.brand{display:flex; align-items:center; gap:11px; min-height:48px; flex:0 0 auto}
+.brand .mark{width:44px; height:44px; border-radius:calc(var(--radius) * .7); background:var(--accent); color:var(--accent-ink); display:grid; place-items:center; font-weight:900; font-size:1.05rem; letter-spacing:-.03em}
+.brand b{display:block; font-size:1.02rem; line-height:1.2}
+.brand small{display:block; color:var(--muted); font-size:.74rem; line-height:1.4}
+.head .call{display:none; margin-inline-start:auto}
+.navrow{flex:1 0 100%; order:3; border-top:1px solid var(--line); overflow-x:auto; scrollbar-width:none}
+.navrow::-webkit-scrollbar{display:none}
+.navrow ul{display:flex; gap:4px; padding-block:6px; white-space:nowrap}
+.navrow a{display:inline-block; padding:7px 12px; border-radius:99px; font-size:.88rem; color:var(--muted); font-weight:600}
+.navrow a:hover{background:var(--surface2); color:var(--ink)}
+.navrow .hide-sm{display:none}
+@media (min-width:560px){.navrow .hide-sm{display:inline-block}}
+
+/* buttons */
+.btn{display:inline-flex; align-items:center; justify-content:center; gap:9px; min-height:52px; padding:0 24px; border-radius:calc(var(--radius) * .8); font-weight:800; font-size:1rem; border:1px solid transparent; transition:transform .15s ease, background .15s ease}
+.btn:active{transform:translateY(1px)}
+.btn-primary{background:var(--accent); color:var(--accent-ink)}
+.btn-primary:hover{filter:brightness(1.07)}
+.btn-ghost{border-color:color-mix(in srgb,var(--ink) 30%,transparent); color:var(--ink); background:color-mix(in srgb,var(--bg) 40%,transparent)}
+.btn-ghost:hover{background:color-mix(in srgb,var(--ink) 12%,transparent)}
+.btn svg{flex:0 0 auto}
+.btn-sm{min-height:44px; padding:0 18px; font-size:.9rem}
+
+/* hero */
+.hero{position:relative; isolation:isolate; display:grid; align-items:end; min-height:clamp(520px,84svh,760px); padding-block:clamp(28px,7vw,64px)}
+.hero-bg{position:absolute; inset:0; z-index:-2; overflow:hidden}
+.hero-bg img{width:100%; height:100%; object-fit:cover; object-position:center 42%}
+.hero::after{content:""; position:absolute; inset:0; z-index:-1; background:linear-gradient(to top,var(--bg) 4%,color-mix(in srgb,var(--bg) 72%,transparent) 42%,color-mix(in srgb,var(--bg) 18%,transparent) 78%,color-mix(in srgb,var(--bg) 45%,transparent))}
+.hero-in{max-width:44rem}
+.h1-name{display:block; font-size:.4em; font-weight:800; letter-spacing:.01em; color:var(--accent); line-height:1.5; margin-bottom:4px}
+.hero h1{font-size:clamp(2rem,7.2vw,3.9rem); font-weight:900; letter-spacing:-.02em; line-height:1.15; text-wrap:balance}
+.hero .lead{color:color-mix(in srgb,var(--ink) 86%,transparent); margin-top:16px; font-size:clamp(1rem,2.6vw,1.16rem); max-width:36rem}
+.cta-row{display:flex; flex-wrap:wrap; gap:12px; margin-top:26px}
+.hero-facts{display:flex; flex-wrap:wrap; gap:10px 22px; margin-top:26px; font-size:.9rem; color:color-mix(in srgb,var(--ink) 80%,transparent)}
+.hero-facts li{display:flex; align-items:center; gap:8px}
+.hero-facts .star{color:var(--accent)}
+
+/* strip */
+.strip{background:var(--surface); border-block:1px solid var(--line)}
+.strip ul{display:grid; grid-template-columns:repeat(2,1fr); gap:1px; background:var(--line)}
+.strip li{background:var(--surface); padding:18px 16px}
+.strip b{display:block; font-size:1rem; font-weight:800}
+.strip span{display:block; color:var(--muted); font-size:.82rem; margin-top:2px}
+
+/* cards */
+.grid{display:grid; gap:16px}
+.card{background:var(--surface); border:1px solid var(--line); border-radius:var(--radius); overflow:hidden; box-shadow:var(--shadow)}
+.card-media{position:relative; display:block; aspect-ratio:4/3; overflow:hidden}
+.card-media img{width:100%; height:100%; object-fit:cover; transition:transform .5s ease}
+.card:hover .card-media img{transform:scale(1.04)}
+.card-body{padding:18px}
+.card h3{font-size:1.14rem}
+.card p{color:var(--muted); font-size:.92rem; margin-top:6px}
+.price{font-weight:900; font-size:1.22rem; color:var(--ink); white-space:nowrap}
+.price small{font-size:.74rem; font-weight:600; color:var(--muted)}
+.badge{position:absolute; inset-block-start:12px; inset-inline-start:12px; background:var(--accent); color:var(--accent-ink); font-size:.72rem; font-weight:800; padding:4px 10px; border-radius:99px}
+
+/* menu list */
+.menu-group{margin-top:30px}
+.menu-group h3{font-size:1.05rem; color:var(--accent); letter-spacing:.02em}
+.menu-list{margin-top:10px; display:grid; gap:2px}
+.menu-list li{display:flex; align-items:baseline; gap:10px; padding:13px 2px; border-bottom:1px solid var(--line)}
+.menu-list li:last-child{border-bottom:0}
+.menu-list .nm{font-weight:700}
+.menu-list .ds{display:block; color:var(--muted); font-size:.84rem; font-weight:400; line-height:1.6}
+.menu-list .dots{flex:1 1 auto; border-bottom:1px dotted color-mix(in srgb,var(--muted) 45%,transparent); transform:translateY(-4px)}
+.menu-list .pr{font-weight:800; white-space:nowrap}
+
+/* gallery */
+.gallery{display:grid; grid-template-columns:repeat(2,1fr); gap:10px}
+.gallery figure{margin:0; position:relative; overflow:hidden; border-radius:calc(var(--radius) * .8); background:var(--surface2)}
+.gallery img{width:100%; height:100%; object-fit:cover; aspect-ratio:1/1}
+.gallery figcaption{position:absolute; inset-inline:0; inset-block-end:0; padding:22px 12px 10px; font-size:.78rem; font-weight:700; background:linear-gradient(to top,rgba(0,0,0,.82),transparent)}
+.gallery .tall img{aspect-ratio:3/4}
+
+/* hours + map */
+.two-col{display:grid; gap:22px}
+.hours{border:1px solid var(--line); border-radius:var(--radius); overflow:hidden; background:var(--surface)}
+.hours caption{text-align:start; padding:16px 18px; font-weight:800; border-bottom:1px solid var(--line)}
+.hours table{width:100%; border-collapse:collapse; font-size:.94rem}
+.hours th,.hours td{padding:11px 18px; text-align:start; border-bottom:1px solid var(--line); font-weight:400}
+.hours tr:last-child th,.hours tr:last-child td{border-bottom:0}
+.hours th{font-weight:700}
+.hours td{color:var(--muted); text-align:end; font-variant-numeric:tabular-nums}
+.hours tr[aria-current="true"]{background:color-mix(in srgb,var(--accent) 14%,transparent)}
+.hours tr[aria-current="true"] th,.hours tr[aria-current="true"] td{color:var(--ink); font-weight:800}
+.map{border:1px solid var(--line); border-radius:var(--radius); overflow:hidden; background:var(--surface2); display:flex; flex-direction:column}
+.map iframe{display:block; width:100%; height:clamp(260px,46vw,360px); border:0; filter:grayscale(.2) contrast(1.02)}
+.addr-card{padding:18px; border-top:1px solid var(--line)}
+.addr-card b{display:block}
+.addr-card span{color:var(--muted); font-size:.9rem}
+
+/* reviews */
+.review{background:var(--surface); border:1px solid var(--line); border-radius:var(--radius); padding:20px}
+.stars{color:var(--accent); letter-spacing:2px; font-size:.95rem}
+.stars .dim{color:color-mix(in srgb,var(--muted) 55%,transparent)}
+.review blockquote{margin:10px 0 0; font-size:.97rem; line-height:1.75}
+.who{display:flex; align-items:center; gap:10px; margin-top:16px}
+.who .av{width:38px; height:38px; border-radius:50%; background:var(--surface2); border:1px solid var(--line); display:grid; place-items:center; font-weight:800; color:var(--accent)}
+.who b{display:block; font-size:.92rem; line-height:1.3}
+.who span{display:block; color:var(--muted); font-size:.78rem}
+
+/* about */
+.about{display:grid; gap:24px; align-items:center}
+.about-media{border-radius:var(--radius); overflow:hidden; box-shadow:var(--shadow)}
+.about-media img{width:100%; aspect-ratio:4/3; object-fit:cover}
+.about p{color:var(--muted); margin-top:14px}
+.stats{display:grid; grid-template-columns:repeat(3,1fr); gap:10px; margin-top:22px}
+.stats div{background:var(--surface); border:1px solid var(--line); border-radius:calc(var(--radius) * .7); padding:14px}
+.stats b{display:block; font-size:1.5rem; font-weight:900; color:var(--accent); line-height:1.1}
+.stats span{font-size:.78rem; color:var(--muted)}
+
+/* footer */
+.foot{background:var(--surface); border-top:1px solid var(--line); padding-block:44px 28px; margin-top:0}
+.foot-grid{display:grid; gap:26px}
+.foot h2{font-size:1rem; color:var(--accent); letter-spacing:.08em; text-transform:uppercase; margin-bottom:10px}
+.foot p,.foot a{color:var(--muted); font-size:.94rem}
+.foot a:hover{color:var(--ink)}
+.foot .tel{font-size:1.3rem; font-weight:800; color:var(--ink); display:inline-block; margin-top:4px}
+.foot-bottom{display:flex; flex-wrap:wrap; gap:10px; justify-content:space-between; align-items:center; margin-top:34px; padding-top:18px; border-top:1px solid var(--line); font-size:.78rem; color:var(--muted)}
+.demo-note{display:inline-block; border:1px dashed color-mix(in srgb,var(--muted) 50%,transparent); padding:4px 10px; border-radius:99px}
+
+/* sticky mobile bar */
+.bar{position:fixed; inset-inline:0; inset-block-end:0; z-index:70; display:grid; grid-template-columns:1fr 1fr; gap:10px; padding:10px var(--pad) calc(10px + env(safe-area-inset-bottom)); background:color-mix(in srgb,var(--bg) 94%,transparent); backdrop-filter:blur(16px); border-top:1px solid var(--line)}
+.bar .btn{width:100%; min-height:50px}
+.bar .wa{background:#0f7a41; color:#fff}
+.bar .call{background:var(--accent); color:var(--accent-ink)}
+
+@media (min-width:640px){
+  .strip ul{grid-template-columns:repeat(4,1fr)}
+  .gallery{grid-template-columns:repeat(3,1fr)}
+  .grid.g3{grid-template-columns:repeat(3,1fr)}
+  .grid.g2{grid-template-columns:repeat(2,1fr)}
+}
+@media (min-width:900px){
+  body{padding-bottom:0}
+  .head-in{flex-wrap:nowrap}
+  .navrow{flex:0 0 auto; order:0}
+  .bar{display:none}
+  .head .call{display:inline-flex}
+  .navrow{border-top:0; margin-inline-start:auto}
+  .navrow ul{padding-block:0}
+  .head-in{padding-block:12px}
+  .two-col{grid-template-columns:1fr 1.15fr}
+  .about{grid-template-columns:1.05fr 1fr; gap:40px}
+  .foot-grid{grid-template-columns:1.4fr 1fr 1fr}
+  .hero{min-height:min(88svh,820px)}
+  .gallery{grid-template-columns:repeat(4,1fr)}
+  .gallery .span2{grid-column:span 2}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important; transition:none!important; scroll-behavior:auto!important}
+  .card:hover .card-media img{transform:none}
+}
+
+</style>
+<meta property="og:type" content="business.business">
+<meta property="og:locale" content="ar_EG">
+<meta property="og:site_name" content="Galaxy Gym">
+<meta property="og:title" content="Galaxy Gym | جيم في الهرم">
+<meta property="og:description" content="Galaxy Gym في الهرم – الجيزة: حديد وكارديو وأجهزة كاملة على دورين، وحصص كروس فيت وبوكسينج كل يوم. باقات من غير عقود طويلة، ومدرب شخصي لو محتاج حد يمشي معاك خطوة بخطوة.">
+<meta property="og:image" content="https://ziadassy.github.io/shop-sites/img/gz-hero.jpg">
+<meta property="og:image:width" content="1400">
+<meta property="og:image:height" content="933">
+<meta property="og:url" content="https://ziadassy.github.io/shop-sites/for/galaxy-gym/">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+<body>
+<a class="skip" href="#main">تخطّى إلى المحتوى</a>
+
+<header class="head">
+  <div class="wrap head-in">
+    <a class="brand" href="/shop-sites/for/galaxy-gym/">
+      <span class="mark" aria-hidden="true">GA</span>
+      <span><b>Galaxy Gym</b><small>جيم · الهرم – الجيزة</small></span>
+    </a>
+    <nav class="navrow" aria-label="أقسام الصفحة">
+      <ul>
+        <li><a class="" href="#plans">الباقات</a></li><li><a class="" href="#classes">الحصص</a></li><li><a class="hide-sm" href="#gallery">الصور</a></li><li><a class="" href="#visit">المواعيد والموقع</a></li><li><a class="hide-sm" href="#reviews">التقييمات</a></li>
+      </ul>
+    </nav>
+    <a class="btn btn-primary btn-sm call" href="tel:+201000008087">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+      0000 008 087
+    </a>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero">
+    <div class="hero-bg">
+      <img src="/shop-sites/img/gz-hero.jpg" srcset="/shop-sites/img/gz-hero-800.jpg 800w, /shop-sites/img/gz-hero.jpg 1400w" sizes="100vw" alt="صالة الأثقال في باور زون جيم" width="1400" height="933" fetchpriority="high" decoding="async">
+    </div>
+    <div class="wrap hero-in">
+      <span class="kicker">جيم · الهرم – الجيزة</span>
+      <h1><span class="h1-name">Galaxy Gym</span>اتمرن في مكان مجهّز، مع ناس بتعرف تدرّب</h1>
+      <p class="lead">حديد وكارديو وأجهزة كاملة على دورين، وحصص كروس فيت وبوكسينج كل يوم. باقات من غير عقود طويلة، ومدرب شخصي لو محتاج حد يمشي معاك خطوة بخطوة.</p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="https://wa.me/201000008087?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B9%D8%B1%D9%81%20%D8%A8%D8%A7%D9%82%D8%A7%D8%AA%20Galaxy%20Gym%20%D9%88%D8%A3%D8%AD%D8%AC%D8%B2%20%D8%B2%D9%8A%D8%A7%D8%B1%D8%A9." target="_blank" rel="noopener">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.6-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.1-.2 0-.4.1-.5l.7-.8c.1-.2.1-.4 0-.6l-.8-1.7c-.1-.3-.3-.3-.5-.3h-.5c-.2 0-.5.1-.7.4-.3.3-.9 1-.9 2.3 0 1.4 1 2.7 1.1 2.9.1.2 1.8 3 4.5 4 .6.3 1.1.4 1.5.5.6.2 1.2.2 1.6.1.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2 0-.1-.2-.2-.4-.3z"/></svg>
+          احجز زيارة تجريبية
+        </a>
+        <a class="btn btn-ghost" href="#plans">شوف الباقات</a>
+      </div>
+      <ul class="hero-facts"><li><span class="star" aria-hidden="true">★</span> 4.7 من 386 تقييم</li><li>مفتوح 6 ص – 12 بالليل</li><li>الهرم – الجيزة</li></ul>
+    </div>
+  </section>
+
+  <div class="strip"><div class="wrap"><ul><li><b>18 ساعة فتح</b><span>كل يوم</span></li><li><b>6 مدربين</b><span>معتمدين</span></li><li><b>دورين أجهزة</b><span>حديد وكارديو</span></li><li><b>بدون عقود</b><span>باقات شهرية</span></li></ul></div></div>
+
+  <section class="section" id="plans">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">الباقات</span>
+        <h2>اختار اللي يناسب التزامك</h2>
+        <p>كل الباقات بتشمل الحصص الجماعية والقياس الشهري. تدفع مرة واحدة، ومفيش تجديد تلقائي.</p>
+      </div>
+      <div class="grid g3"><article class="card">
+  <a class="card-media" href="#book"><span></span><img src="/shop-sites/img/gz-floor.jpg" alt="صالة أجهزة باور زون" width="880" height="660" loading="lazy" decoding="async"></a>
+  <div class="card-body"><h3>باقة شهر</h3><p>دخول غير محدود للجيم وكل الحصص الجماعية لمدة شهر.</p>
+  <p style="margin-top:12px"><span class="price">600 <small>ج.م / شهر</small></span></p></div>
+</article><article class="card">
+  <a class="card-media" href="#book"><span><span class="badge">الأكثر اختيارًا</span></span><img src="/shop-sites/img/gz-dumbbells.jpg" alt="رف دمبلز في الجيم" width="880" height="660" loading="lazy" decoding="async"></a>
+  <div class="card-body"><h3>باقة 3 شهور</h3><p>وفّر 300 جنيه، ودخول غير محدود لكل حاجة.</p>
+  <p style="margin-top:12px"><span class="price">1,500 <small>ج.م / 3 شهور</small></span></p></div>
+</article><article class="card">
+  <a class="card-media" href="#book"><span></span><img src="/shop-sites/img/gz-kettle.jpg" alt="كيتل بيلز على أرضية الجيم" width="880" height="660" loading="lazy" decoding="async"></a>
+  <div class="card-body"><h3>باقة 6 شهور</h3><p>أقل سعر للشهر، مع متابعة وزن وقياس كل شهر.</p>
+  <p style="margin-top:12px"><span class="price">2,600 <small>ج.م / 6 شهور</small></span></p></div>
+</article></div><div class="menu-group"><h3>الحصص والخدمات</h3><ul class="menu-list"><li><span><span class="nm">كروس فيت</span><span class="ds">السبت والثلاثاء والخميس · 7:00 م</span></span><span class="dots"></span><span class="pr">مجانًا مع الباقة</span></li><li><span><span class="nm">بوكسينج</span><span class="ds">الأحد والأربعاء · 9:00 م</span></span><span class="dots"></span><span class="pr">مجانًا مع الباقة</span></li><li><span><span class="nm">حديد للسيدات</span><span class="ds">كل يوم · 6:00 م</span></span><span class="dots"></span><span class="pr">مجانًا مع الباقة</span></li><li><span><span class="nm">كارديو وحرق</span><span class="ds">كل يوم · 8:00 ص</span></span><span class="dots"></span><span class="pr">مجانًا مع الباقة</span></li><li><span><span class="nm">حصة فردية مع مدرب</span><span class="ds">45 دقيقة، بموعد مسبق</span></span><span class="dots"></span><span class="pr">60 ج.م</span></li><li><span><span class="nm">مدرب شخصي</span><span class="ds">4 حصص في الشهر + برنامج تغذية</span></span><span class="dots"></span><span class="pr">600 ج.م</span></li><li><span><span class="nm">قياس إنبودي</span><span class="ds">تحليل دهون وعضلات</span></span><span class="dots"></span><span class="pr">50 ج.م</span></li></ul></div>
+    </div>
+  </section>
+
+  <section class="section alt" id="gallery">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">من المكان</span>
+        <h2>جوه الجيم</h2>
+        <p>الأجهزة والصالات اللي هتتمرن فيها، من غير فلتر ومن غير تعديل.</p>
+      </div>
+      <div class="gallery">
+        <figure><img src="/shop-sites/img/gz-floor.jpg" alt="صالة أجهزة كبيرة فيها مشايات وأوزان" width="880" height="880" loading="lazy" decoding="async"><figcaption>صالة الأجهزة</figcaption></figure><figure><img src="/shop-sites/img/gz-class.jpg" alt="ناس بتتمرن في صالة الجيم" width="880" height="880" loading="lazy" decoding="async"><figcaption>وقت الحصص</figcaption></figure><figure><img src="/shop-sites/img/gz-turf.jpg" alt="منطقة نجيل صناعي وأوزان" width="880" height="880" loading="lazy" decoding="async"><figcaption>منطقة التدريب</figcaption></figure><figure><img src="/shop-sites/img/gz-dumbbells.jpg" alt="رف دمبلز كامل" width="880" height="880" loading="lazy" decoding="async"><figcaption>رف الدمبلز</figcaption></figure><figure><img src="/shop-sites/img/gz-kettle.jpg" alt="كيتل بيلز على الأرض" width="880" height="880" loading="lazy" decoding="async"><figcaption>منطقة الكيتل بيل</figcaption></figure><figure><img src="/shop-sites/img/gz-deadlift.jpg" alt="بار حديد على الأرض" width="880" height="880" loading="lazy" decoding="async"><figcaption>منصة الرفع</figcaption></figure><figure><img src="/shop-sites/img/gz-lift.jpg" alt="لاعب بيرفع بار في جيم مظلم" width="880" height="880" loading="lazy" decoding="async"><figcaption>الحديد الحر</figcaption></figure><figure><img src="/shop-sites/img/gz-member.jpg" alt="لاعبة بترفع بار في الجيم" width="880" height="880" loading="lazy" decoding="async"><figcaption>تمرين الأوزان</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="visit">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">المواعيد والوصول</span>
+        <h2>تيجي إمتى؟ وإزاي توصل؟</h2>
+        <p>بنفتح 18 ساعة في اليوم. الجمعة بنبدأ متأخر شوية، والأحد بنقفل بدري.</p>
+      </div>
+      <div class="two-col">
+        <div class="hours">
+          <table>
+            <caption>مواعيد العمل</caption>
+            <tbody>
+              <tr data-day="0"><th scope="row">الأحد</th><td>6:00 ص – 10:00 م</td></tr><tr data-day="1"><th scope="row">الاثنين</th><td>6:00 ص – 12:00 بالليل</td></tr><tr data-day="2"><th scope="row">الثلاثاء</th><td>6:00 ص – 12:00 بالليل</td></tr><tr data-day="3"><th scope="row">الأربعاء</th><td>6:00 ص – 12:00 بالليل</td></tr><tr data-day="4"><th scope="row">الخميس</th><td>6:00 ص – 12:00 بالليل</td></tr><tr data-day="5"><th scope="row">الجمعة</th><td>8:00 ص – 12:00 بالليل</td></tr><tr data-day="6"><th scope="row">السبت</th><td>6:00 ص – 12:00 بالليل</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="map">
+          <iframe src="https://www.google.com/maps?q=29.988,31.17&z=16&hl=ar&output=embed" title="خريطة توضح موقع Galaxy Gym" loading="lazy" referrerpolicy="no-referrer-when-downgrade" width="600" height="360" allowfullscreen></iframe>
+          <div class="addr-card">
+            <b>الهرم – الجيزة</b>
+            <span>العنوان التفصيلي يتحط هنا قبل التسليم</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt" id="reviews">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">الناس بتقول</span>
+        <h2>تقييم 4.7 من 386 زائر</h2>
+        <p>متوسط التقييم 4.7 من 386 عضو.</p>
+      </div>
+      <div class="grid g3">
+        <article class="review">
+  <div class="stars" aria-label="5 من 5">★★★★★</div>
+  <blockquote>«أحسن حاجة إنه مش زحمة. بتمرن 7 بالليل وبلاقي جهاز فاضي. المدربين بيساعدوا من غير ما يزنقوا عليك.»</blockquote>
+  <div class="who"><span class="av" aria-hidden="true">ع</span><div><b>عمرو الشريف</b><span>مدينة نصر</span></div></div>
+</article><article class="review">
+  <div class="stars" aria-label="5 من 5">★★★★★</div>
+  <blockquote>«حصة الكروس فيت مع كابتن يوسف قوية جدًا. الجيم نضيف والحمامات نضيفة، وده مش حاجة سهلة تلاقيها.»</blockquote>
+  <div class="who"><span class="av" aria-hidden="true">ي</span><div><b>ياسمين حسن</b><span>مصر الجديدة</span></div></div>
+</article><article class="review">
+  <div class="stars" aria-label="4 من 5">★★★★<span class="dim">★</span></div>
+  <blockquote>«الأجهزة جديدة والأسعار معقولة. بس نفسي يزوّدوا مرايا في منطقة الحديد الحر.»</blockquote>
+  <div class="who"><span class="av" aria-hidden="true">م</span><div><b>محمد جمال</b><span>مدينة نصر</span></div></div>
+</article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="about">
+    <div class="wrap about">
+      <div class="about-media">
+        <img src="/shop-sites/img/gz-rack.jpg" alt="رف أوزان في باور زون جيم" width="880" height="660" loading="lazy" decoding="async">
+      </div>
+      <div>
+        <span class="kicker">عن المكان</span>
+        <h2>جيم بنى ناس، مش بس أجهزة</h2>
+        <p>باور زون فتح سنة 2019 على دورين في عباس العقاد. عندنا حديد حر ورفوف دمبلز لحد 50 كيلو، ومشايات وأجهزة كارديو، ومنطقة كروس فيت بنجيل صناعي وسليج.</p><p>بنحدد عدد الأعضاء في كل ساعة عشان تلاقي جهاز فاضي وقت ما تيجي. والمدربين في الصالة، مش في المكتب: حد بيصححلك الحركة من أول يوم.</p>
+        <div class="stats">
+          <div><b>2</b><span>دور أجهزة</span></div><div><b>6</b><span>مدربين معتمدين</span></div><div><b>18</b><span>ساعة فتح في اليوم</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h2>Galaxy Gym</h2>
+        <p>الهرم – الجيزة</p>
+        <p>الهرم – الجيزة</p>
+        <a class="tel" href="tel:+201000008087">0000 008 087</a>
+        <p style="margin-top:12px"><a class="btn btn-ghost btn-sm" href="https://wa.me/201000008087?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B9%D8%B1%D9%81%20%D8%A8%D8%A7%D9%82%D8%A7%D8%AA%20Galaxy%20Gym%20%D9%88%D8%A3%D8%AD%D8%AC%D8%B2%20%D8%B2%D9%8A%D8%A7%D8%B1%D8%A9." target="_blank" rel="noopener">كلّمنا على واتساب</a></p>
+      </div>
+      <div>
+        <h2>المواعيد</h2>
+        <p>السبت – الخميس 6:00 ص – 12:00 بالليل · الجمعة 8:00 ص – 12:00 بالليل</p>
+      </div>
+      <div>
+        <h2>روابط</h2>
+        <ul>
+          <li><a href="#plans">الباقات</a></li>
+          <li><a href="#gallery">صور المكان</a></li>
+          <li><a href="#visit">المواعيد والموقع</a></li>
+          <li><a href="#reviews">التقييمات</a></li>
+          <li><a href="#about">عن المكان</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span class="demo-note">نموذج تجريبي — الأرقام والعناوين للعرض فقط</span>
+      <span>© 2026 Galaxy Gym · الصور من Unsplash بترخيص حر</span>
+    </div>
+  </div>
+</footer>
+
+<div class="bar" aria-label="تواصل سريع">
+  <a class="btn call" href="tel:+201000008087">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+    اتصال
+  </a>
+  <a class="btn wa" href="https://wa.me/201000008087?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B9%D8%B1%D9%81%20%D8%A8%D8%A7%D9%82%D8%A7%D8%AA%20Galaxy%20Gym%20%D9%88%D8%A3%D8%AD%D8%AC%D8%B2%20%D8%B2%D9%8A%D8%A7%D8%B1%D8%A9." target="_blank" rel="noopener">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.6-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.1-.2 0-.4.1-.5l.7-.8c.1-.2.1-.4 0-.6l-.8-1.7c-.1-.3-.3-.3-.5-.3h-.5c-.2 0-.5.1-.7.4-.3.3-.9 1-.9 2.3 0 1.4 1 2.7 1.1 2.9.1.2 1.8 3 4.5 4 .6.3 1.1.4 1.5.5.6.2 1.2.2 1.6.1.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2 0-.1-.2-.2-.4-.3z"/></svg>
+    واتساب
+  </a>
+</div>
+
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ExerciseGym", "name": "Galaxy Gym", "image": "https://ziadassy.github.io/shop-sites/img/gz-hero.jpg", "url": "https://ziadassy.github.io/shop-sites/for/galaxy-gym/", "telephone": "+201000008087", "priceRange": "600–2600 ج.م", "address": {"@type": "PostalAddress", "streetAddress": "الهرم – الجيزة", "addressLocality": "الهرم", "addressRegion": "الجيزة", "addressCountry": "EG"}, "geo": {"@type": "GeoCoordinates", "latitude": 29.988, "longitude": 31.17}, "hasMap": "https://www.google.com/maps?q=29.988,31.17", "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Saturday"], "opens": "06:00", "closes": "00:00"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": "Sunday", "opens": "06:00", "closes": "22:00"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": "Friday", "opens": "08:00", "closes": "00:00"}], "aggregateRating": {"@type": "AggregateRating", "ratingValue": "4.7", "reviewCount": "386"}}</script>
+<script>
+(function(){
+  var d=new Date().getDay();
+  var rows=document.querySelectorAll('.hours tr[data-day]');
+  for(var i=0;i<rows.length;i++){ if(+rows[i].getAttribute('data-day')===d){ rows[i].setAttribute('aria-current','true'); } }
+})();
+</script>
+</body>
+</html>
