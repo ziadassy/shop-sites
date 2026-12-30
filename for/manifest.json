@@ -1,0 +1,302 @@
+[
+ {
+  "slug": "sovrano-restaurant-cafe",
+  "name": "Sovrano Restaurant & Cafe",
+  "area": "مصر الجديدة – البستان",
+  "category": "مطعم وكافيه",
+  "phone": "0208400844",
+  "wa": "https://wa.me/201208400844",
+  "template": "food",
+  "url": "https://ziadassy.github.io/shop-sites/for/sovrano-restaurant-cafe/"
+ },
+ {
+  "slug": "cafe-greco",
+  "name": "Café Greco",
+  "area": "المعادي – شارع ٩",
+  "category": "كافيه",
+  "phone": "0227930397",
+  "wa": "https://wa.me/201227930397",
+  "template": "cafe",
+  "url": "https://ziadassy.github.io/shop-sites/for/cafe-greco/"
+ },
+ {
+  "slug": "el-qahwa-khan",
+  "name": "El Qahwa Khan",
+  "area": "المعادي – العرابي",
+  "category": "كافيه",
+  "phone": "0202512482",
+  "wa": "https://wa.me/201202512482",
+  "template": "cafe",
+  "url": "https://ziadassy.github.io/shop-sites/for/el-qahwa-khan/"
+ },
+ {
+  "slug": "tree-lounge-maadi",
+  "name": "Tree Lounge Maadi",
+  "area": "المعادي – الخبيري",
+  "category": "كافيه",
+  "phone": "0025579192",
+  "wa": "https://wa.me/201025579192",
+  "template": "cafe",
+  "url": "https://ziadassy.github.io/shop-sites/for/tree-lounge-maadi/"
+ },
+ {
+  "slug": "kavun",
+  "name": "Kavun",
+  "area": "الزمالك",
+  "category": "كافيه",
+  "phone": "0040433168",
+  "wa": "https://wa.me/201040433168",
+  "template": "cafe",
+  "url": "https://ziadassy.github.io/shop-sites/for/kavun/"
+ },
+ {
+  "slug": "aroma-v60",
+  "name": "Aroma (V60)",
+  "area": "الشيراتون",
+  "category": "كافيه ومحمصة",
+  "phone": "0100100311",
+  "wa": "https://wa.me/201100100311",
+  "template": "cafe",
+  "url": "https://ziadassy.github.io/shop-sites/for/aroma-v60/"
+ },
+ {
+  "slug": "h2o-gym-spa",
+  "name": "H2O Gym & Spa",
+  "area": "العجوزة – الجيزة",
+  "category": "جيم",
+  "phone": "0159300002",
+  "wa": "https://wa.me/201159300002",
+  "template": "gym",
+  "url": "https://ziadassy.github.io/shop-sites/for/h2o-gym-spa/"
+ },
+ {
+  "slug": "sky-gym",
+  "name": "Sky Gym",
+  "area": "الجيزة – شارع سوريا",
+  "category": "جيم",
+  "phone": "0221575762",
+  "wa": "https://wa.me/201221575762",
+  "template": "gym",
+  "url": "https://ziadassy.github.io/shop-sites/for/sky-gym/"
+ },
+ {
+  "slug": "i-energy-gym",
+  "name": "I-Energy Gym",
+  "area": "العجوزة – الجيزة",
+  "category": "جيم",
+  "phone": "0281188801",
+  "wa": "https://wa.me/201281188801",
+  "template": "gym",
+  "url": "https://ziadassy.github.io/shop-sites/for/i-energy-gym/"
+ },
+ {
+  "slug": "prime-camp-power-fitness",
+  "name": "Prime Camp Power & Fitness",
+  "area": "الهرم – الجيزة",
+  "category": "جيم",
+  "phone": "0034410260",
+  "wa": "https://wa.me/201034410260",
+  "template": "gym",
+  "url": "https://ziadassy.github.io/shop-sites/for/prime-camp-power-fitness/"
+ },
+ {
+  "slug": "fit-corner-gym",
+  "name": "Fit Corner Gym",
+  "area": "الهرم – الجيزة",
+  "category": "جيم",
+  "phone": "0111283835",
+  "wa": "https://wa.me/201111283835",
+  "template": "gym",
+  "url": "https://ziadassy.github.io/shop-sites/for/fit-corner-gym/"
+ },
+ {
+  "slug": "time-gym-5",
+  "name": "Time Gym 5",
+  "area": "الهرم – الجيزة",
+  "category": "جيم",
+  "phone": "0039263117",
+  "wa": "https://wa.me/201039263117",
+  "template": "gym",
+  "url": "https://ziadassy.github.io/shop-sites/for/time-gym-5/"
+ },
+ {
+  "slug": "amon-gym",
+  "name": "Amon GYM",
+  "area": "الهرم – الجيزة",
+  "category": "جيم",
+  "phone": "0221476678",
+  "wa": "https://wa.me/201221476678",
+  "template": "gym",
+  "url": "https://ziadassy.github.io/shop-sites/for/amon-gym/"
+ },
+ {
+  "slug": "galaxy-gym",
+  "name": "Galaxy Gym",
+  "area": "الهرم – الجيزة",
+  "category": "جيم",
+  "phone": "0000008087",
+  "wa": "https://wa.me/201000008087",
+  "template": "gym",
+  "url": "https://ziadassy.github.io/shop-sites/for/galaxy-gym/"
+ },
+ {
+  "slug": "castello-fitness-gym",
+  "name": "Castello Fitness Gym",
+  "area": "الدقي – الجيزة",
+  "category": "جيم",
+  "phone": "0110033328",
+  "wa": "https://wa.me/201110033328",
+  "template": "gym",
+  "url": "https://ziadassy.github.io/shop-sites/for/castello-fitness-gym/"
+ },
+ {
+  "slug": "art-gym-mohandessin",
+  "name": "ART GYM Mohandessin",
+  "area": "المهندسين",
+  "category": "جيم",
+  "phone": "0544444660",
+  "wa": "https://wa.me/201544444660",
+  "template": "gym",
+  "url": "https://ziadassy.github.io/shop-sites/for/art-gym-mohandessin/"
+ },
+ {
+  "slug": "your-gym-ladies",
+  "name": "Your Gym Ladies",
+  "area": "الدقي",
+  "category": "جيم للسيدات",
+  "phone": "0050556660",
+  "wa": "https://wa.me/201050556660",
+  "template": "gym",
+  "url": "https://ziadassy.github.io/shop-sites/for/your-gym-ladies/"
+ },
+ {
+  "slug": "v-cut-functional-training",
+  "name": "V-Cut Functional Training",
+  "area": "المعادي",
+  "category": "فيتنس",
+  "phone": "0129242499",
+  "wa": "https://wa.me/201129242499",
+  "template": "gym",
+  "url": "https://ziadassy.github.io/shop-sites/for/v-cut-functional-training/"
+ },
+ {
+  "slug": "town-gym-maadi",
+  "name": "Town Gym Maadi",
+  "area": "المعادي",
+  "category": "جيم",
+  "phone": "0098982242",
+  "wa": "https://wa.me/201098982242",
+  "template": "gym",
+  "url": "https://ziadassy.github.io/shop-sites/for/town-gym-maadi/"
+ },
+ {
+  "slug": "club-7",
+  "name": "Club 7",
+  "area": "المعادي",
+  "category": "جيم",
+  "phone": "0204051117",
+  "wa": "https://wa.me/201204051117",
+  "template": "gym",
+  "url": "https://ziadassy.github.io/shop-sites/for/club-7/"
+ },
+ {
+  "slug": "morph-gym",
+  "name": "Morph Gym",
+  "area": "مدينة نصر",
+  "category": "جيم",
+  "phone": "0210308785",
+  "wa": "https://wa.me/201210308785",
+  "template": "gym",
+  "url": "https://ziadassy.github.io/shop-sites/for/morph-gym/"
+ },
+ {
+  "slug": "transformers-fitness",
+  "name": "Transformers Fitness",
+  "area": "المعادي",
+  "category": "جيم",
+  "phone": "0021219000",
+  "wa": "https://wa.me/201021219000",
+  "template": "gym",
+  "url": "https://ziadassy.github.io/shop-sites/for/transformers-fitness/"
+ },
+ {
+  "slug": "first-gym",
+  "name": "First GYM",
+  "area": "المعادي",
+  "category": "جيم",
+  "phone": "0009509290",
+  "wa": "https://wa.me/201009509290",
+  "template": "gym",
+  "url": "https://ziadassy.github.io/shop-sites/for/first-gym/"
+ },
+ {
+  "slug": "noir-barber-studio",
+  "name": "Noir Barber Studio",
+  "area": "القصر العيني",
+  "category": "حلاقة",
+  "phone": "0111780810",
+  "wa": "https://wa.me/201111780810",
+  "template": "barber",
+  "url": "https://ziadassy.github.io/shop-sites/for/noir-barber-studio/"
+ },
+ {
+  "slug": "shazly-omar-barber-shop",
+  "name": "Shazly & Omar Barber Shop",
+  "area": "مدينة نصر",
+  "category": "حلاقة",
+  "phone": "0143206024",
+  "wa": "https://wa.me/201143206024",
+  "template": "barber",
+  "url": "https://ziadassy.github.io/shop-sites/for/shazly-omar-barber-shop/"
+ },
+ {
+  "slug": "classic-barber-shop",
+  "name": "Classic Barber Shop",
+  "area": "مدينة نصر – عباس العقاد",
+  "category": "حلاقة",
+  "phone": "0118977775",
+  "wa": "https://wa.me/201118977775",
+  "template": "barber",
+  "url": "https://ziadassy.github.io/shop-sites/for/classic-barber-shop/"
+ },
+ {
+  "slug": "fil-maqqas",
+  "name": "Fil-Maqqas",
+  "area": "المعادي",
+  "category": "حلاقة",
+  "phone": "0149755011",
+  "wa": "https://wa.me/201149755011",
+  "template": "barber",
+  "url": "https://ziadassy.github.io/shop-sites/for/fil-maqqas/"
+ },
+ {
+  "slug": "enzo-barbershop",
+  "name": "Enzo Barbershop",
+  "area": "الدقي",
+  "category": "حلاقة",
+  "phone": "0039403060",
+  "wa": "https://wa.me/201039403060",
+  "template": "barber",
+  "url": "https://ziadassy.github.io/shop-sites/for/enzo-barbershop/"
+ },
+ {
+  "slug": "abdo-negma-barber",
+  "name": "Abdo Negma Barber",
+  "area": "المعادي",
+  "category": "حلاقة",
+  "phone": "0146977628",
+  "wa": "https://wa.me/201146977628",
+  "template": "barber",
+  "url": "https://ziadassy.github.io/shop-sites/for/abdo-negma-barber/"
+ },
+ {
+  "slug": "hassan-barbershop",
+  "name": "HASSAN Barbershop",
+  "area": "مدينة نصر – معز الدولة",
+  "category": "حلاقة",
+  "phone": "0118184755",
+  "wa": "https://wa.me/201118184755",
+  "template": "barber",
+  "url": "https://ziadassy.github.io/shop-sites/for/hassan-barbershop/"
+ }
+]
