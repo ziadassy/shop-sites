@@ -4,7 +4,6 @@
 [data-theme="dark"]{color-scheme:dark;--bg-rgb:18,16,13;--bg:#12100d;--paper:#1b1815;--ink:#f2ede3;--muted:#b6ac9b;--line:#332e27;--accent:#9ec9a6;--accent-ink:#10130f;--sale:#f0937f}
 [data-theme="dark"] .note{background:#2a2318;border-color:#4a3c22}
 [data-theme="dark"] .pdp-img,[data-theme="dark"] .pcard .ph,[data-theme="dark"] .cat{background:#efece5}
-@media(max-width:430px){.brand small{display:none}}
 [data-theme="dark"] .hero p{color:#d9d2c5}
 .themebtn{width:44px;height:44px;border:1px solid var(--line);border-radius:9px;background:transparent;display:grid;place-items:center;cursor:pointer;color:var(--ink);padding:0}
 .themebtn .sun{display:none}
@@ -28,6 +27,7 @@ button{font-family:inherit}
 .brand .mark{width:38px;height:38px;border-radius:9px;background:var(--accent);color:var(--accent-ink);display:grid;place-items:center;font-weight:900}
 .brand b{font-size:1.05rem}
 .brand small{display:block;color:var(--muted);font-size:.7rem;line-height:1.2}
+@media(max-width:430px){.brand small{display:none}.head-in{gap:8px}.cartbtn{padding-inline:10px}}
 .burger{margin-inline-start:auto;width:44px;height:44px;border:1px solid var(--line);border-radius:9px;background:transparent;display:flex;flex-direction:column;justify-content:center;gap:4px;padding:0 11px}
 .burger span{height:2px;background:var(--ink);border-radius:2px}
 .nav{position:fixed;inset:64px 0 auto;background:var(--paper);border-bottom:1px solid var(--line);transform:translateY(-130%);transition:transform .24s ease;z-index:79}
