@@ -134,7 +134,7 @@ document.addEventListener('DOMContentLoaded',function(){
         status:'new',total:total
       })}).then(function(r){
         if(!r.ok) return r.json().then(function(j){throw new Error(j.message||'فشل تسجيل الطلب');});
-        return r.json();
+        return true;
       }).then(function(){
         var items=c.map(function(i){return {order_id:oid,product_id:PROD[i.id]||null,name:i.name,size:i.size,qty:i.q,price:i.price};});
         return fetch(SUPA+'/rest/v1/order_items',{method:'POST',headers:{apikey:SKEY,Authorization:'Bearer '+SKEY,'Content-Type':'application/json'},body:JSON.stringify(items)}).then(function(r2){
