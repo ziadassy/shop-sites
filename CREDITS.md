@@ -1,6 +1,6 @@
 # مصادر الصور — Image credits
 
-كل الصور في هذا المستودع صور فوتوغرافية حقيقية من **Unsplash**، محمّلة داخل المستودع (مش لينك خارجي) ومضغوطة للويب.
+كل الصور في هذا المستودع صور فوتوغرافية حقيقية، محمّلة داخل المستودع (مش لينك خارجي) ومضغوطة للويب. مصدرين: **Unsplash** لمجموعات المتجر والجيم والباربر والكافيه الجديدة، و**Wikimedia Commons** لمجموعة الكافيه القديمة (`img/c-*.jpg`).
 
 **الترخيص:** [Unsplash License](https://unsplash.com/license) — يسمح بالاستخدام التجاري والمجاني بدون إذن أو إلزام بالإسناد. الإسناد مذكور هنا للمصدر والتوثيق.
 
@@ -61,7 +61,73 @@
 | `img/bb-shop.jpg` | Barber chairs in vintage shop | Jason Leung | [Unsplash](https://unsplash.com/photos/salon-interior-with-lighted-pendant-lamps-2seUdPQNy_I) | Unsplash License |
 | `img/bb-tools.jpg` | Hair clippers and grooming tools | Andrea Donato | [Unsplash](https://unsplash.com/photos/hair-clippers-and-grooming-tools-MNu0n-3BIKs) | Unsplash License |
 
+| **كافيه — cafe (Wikimedia Commons)** | | | | |
+| `img/c-hero.jpg` | Coffee Beans, color (28183654506).jpg | Chuck Grimmett | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Coffee_Beans,_color_(28183654506).jpg) | CC0 |
+| `img/c-bag.jpg` | Coffee Bag.jpg | Almonroth | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Coffee_Bag.jpg) | CC BY-SA 3.0 |
+| `img/c-beans.jpg` | Espresso-roasted coffee beans.jpg | غير معروف (الاسم مش مسجل في الملف الأصلي) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Espresso-roasted_coffee_beans.jpg) | CC BY-SA 3.0 |
+| `img/c-roast.jpg` | Coffee Roasting.jpg | Almonroth | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Coffee_Roasting.jpg) | CC BY-SA 3.0 |
+| `img/c-latte.jpg` | Latte art.jpg | Mortefot (Flickr) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Latte_art.jpg) | CC BY-SA 2.0 |
+| `img/c-moka.jpg` | Moka KILT. 01.jpg | Coyau | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Moka_KILT._01.jpg) | CC BY-SA 3.0 |
+| `img/c-grinder.jpg` | Baratza Encore burr coffee grinder and coffee beans.jpg | massage-techniques | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Baratza_Encore_burr_coffee_grinder_and_coffee_beans.jpg) | CC BY-SA 2.0 |
+| `img/c-machine.jpg` | Espresso machine 1.jpg | Herr Andrax (الاسم مش مسجل بشكل كامل في الملف الأصلي) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Espresso_machine_1.jpg) | CC BY-SA 3.0 |
+| `img/c-counter.jpg` | Counter at Deville Coffee, Calgary, Alberta, 2025-07-14.jpg | Chris Woodrich | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Counter_at_Deville_Coffee,_Calgary,_Alberta,_2025-07-14.jpg) | CC BY-SA 4.0 |
+| **كافيه — cafe (Unsplash)** | | | | |
+| `img/cf-hero.jpg` | People in a bright cafe with a white counter | مش مسجل | [Unsplash](https://unsplash.com/photos/4uhIActGSq4) | Unsplash License |
+| `img/cf-latte.jpg` | Latte with heart art on wood | مش مسجل | [Unsplash](https://unsplash.com/photos/ZI20FVfolQA) | Unsplash License |
+| `img/cf-art.jpg` | Person making latte art | مش مسجل | [Unsplash](https://unsplash.com/photos/nzyzAUsbV0M) | Unsplash License |
+| `img/cf-espresso.jpg` | Espresso cups on espresso maker | مش مسجل | [Unsplash](https://unsplash.com/photos/BBFRIGifYQ8) | Unsplash License |
+| `img/cf-espresso-800.jpg` | Same photo as cf-espresso.jpg, resized to 800px | مش مسجل | [Unsplash](https://unsplash.com/photos/BBFRIGifYQ8) | Unsplash License |
+| `img/cf-cappuccino.jpg` | Cappuccino coffee in mug | مش مسجل | [Unsplash](https://unsplash.com/photos/tA90pRfL2gM) | Unsplash License |
+| `img/cf-croissant.jpg` | A pile of freshly baked croissants dusted with sugar | مش مسجل | Unsplash — رابط الصورة مش مسجل | Unsplash License |
+| `img/cf-cheesecake.jpg` | A piece of cheesecake on a plate next to a cup of coffee | مش مسجل | Unsplash — رابط الصورة مش مسجل | Unsplash License |
+| `img/cf-breakfast.jpg` | A table laden with breakfast dishes, tea and coffee | مش مسجل | Unsplash — رابط الصورة مش مسجل | Unsplash License |
+| `img/cf-omelet.jpg` | Egg omelet on white ceramic plate | مش مسجل | [Unsplash](https://unsplash.com/photos/4NdNhu9HxbE) | Unsplash License |
+| `img/cf-interior.jpg` | Cafe interior with hanging bulbs and table | مش مسجل | [Unsplash](https://unsplash.com/photos/VobvKmG-S) | Unsplash License |
+| `img/cf-pourover.jpg` | Pouring hot water over coffee grounds in a pour-over | مش مسجل | Unsplash — رابط الصورة مش مسجل | Unsplash License |
+| `img/cf-people.jpg` | People inside cafe | مش مسجل | [Unsplash](https://unsplash.com/photos/qE1jxYXiwOA) | Unsplash License |
+| `img/cf-people-800.jpg` | Same photo as cf-people.jpg, resized to 800px | مش مسجل | [Unsplash](https://unsplash.com/photos/qE1jxYXiwOA) | Unsplash License |
+
+| **باور زون جيم — gym (مجموعة ويكيميديا)** | | | | |
+| `img/g-hero.jpg` | Gym facilities.jpg | Marvelous Okafor | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Gym_facilities.jpg) | CC0 |
+| `img/g-floor.jpg` | 15269-Athletics Facilities-Whitley Gym-0455 (18843599264).jpg | Texas A&M University-Commerce Marketing Commun | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:15269-Athletics_Facilities-Whitley_Gym-0455_(18843599264).jpg) | CC BY 2.0 |
+| `img/g-weights.jpg` | 15269-Athletics Facilities-Whitley Gym-0449 (18843578974).jpg | Texas A&M University-Commerce Marketing Commun | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:15269-Athletics_Facilities-Whitley_Gym-0449_(18843578974).jpg) | CC BY 2.0 |
+| `img/g-cardio.jpg` | Treadmill-gym.jpg | GhoziSeptiandri | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Treadmill-gym.jpg) | CC BY-SA 4.0 |
+| `img/g-barbell.jpg` | Barbell pad back squat.jpg | RickyBennison | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Barbell_pad_back_squat.jpg) | CC0 |
+| `img/g-train.jpg` | John Quinlan Gym Training 6-2-2018.jpg | Shtarka1 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:John_Quinlan_Gym_Training_6-2-2018.jpg) | CC BY-SA 4.0 |
+| `img/g-dumbbells.jpg` | Colorful pile of dumbbells at the gym.jpg | Ser Amantio di Nicolao | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Colorful_pile_of_dumbbells_at_the_gym.jpg) | CC BY-SA 4.0 |
+| `img/g-machine.jpg` | John Quinlan Gym Training 6-2-2018.jpg | Shtarka1 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:John_Quinlan_Gym_Training_6-2-2018.jpg) | CC BY-SA 4.0 |
+| **صالون الأسطى — barber (مجموعة ويكيميديا)** | | | | |
+| `img/b-hero.jpg` | Young men with trendy haircut at barber shop.jpg | Nenad Stojkovic | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Young_men_with_trendy_haircut_at_barber_shop.jpg) | CC BY 2.0 |
+| `img/b-cut.jpg` | Barber cutting hair with comb. Back view of man in barber shop.jpg | Nenad Stojkovic | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Barber_cutting_hair_with_comb._Back_view_of_man_in_barber_shop.jpg) | CC BY 2.0 |
+| `img/b-beard.jpg` | A Ghanaian Barber trims a beard.jpg | Gkbediako | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:A_Ghanaian_Barber_trims_a_beard.jpg) | CC BY-SA 4.0 |
+| `img/b-shop.jpg` | Barbershop 6815.jpg | Chris Light | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Barbershop_6815.jpg) | CC BY-SA 4.0 |
+| `img/b-style.jpg` | Barber brings a haircut and beard to his client.jpg | Shixart1985 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Barber_brings_a_haircut_and_beard_to_his_client.jpg) | CC BY 2.0 |
+| `img/b-tools.jpg` | Hair Clipper - Wahl (51013604297).jpg | ajay_suresh | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Hair_Clipper_-_Wahl_(51013604297).jpg) | CC BY 2.0 |
+| `img/b-clipper.jpg` | 2023 Maszynka do strzyżenia Enchen Boost.jpg | Jacek Halicki | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:2023_Maszynka_do_strzyżenia_Enchen_Boost.jpg) | CC BY-SA 4.0 |
+| `img/b-street.jpg` | Salon by the street.jpg | 3soitgoes | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Salon_by_the_street.jpg) | CC BY 4.0 |
+| **كشري البلد — koshary (لسه مستخدمة في /for/sovrano-restaurant-cafe/)** | | | | |
+| `img/ks-hero.jpg` | A hand holding a bowl of pasta and chickpeas | حامد طه | [Unsplash](https://unsplash.com/photos/9Tz8JEXfNQU) | Unsplash License |
+| `img/ks-koshary.jpg` | A bowl of pasta topped with sauce and crispy onions | حامد طه | [Unsplash](https://unsplash.com/photos/v6iwEmqTYFI) | Unsplash License |
+| `img/ks-koshary-800.jpg` | Same photo as ks-koshary.jpg, resized to 800px | حامد طه | [Unsplash](https://unsplash.com/photos/v6iwEmqTYFI) | Unsplash License |
+| `img/ks-small.jpg` | Bowl of koshary with chickpeas and pasta | حامد طه | [Unsplash](https://unsplash.com/photos/oUMvXtQ_wps) | Unsplash License |
+| `img/ks-bread.jpg` | Hands cooking flatbread on a large griddle | Zoshua Colah | [Unsplash](https://unsplash.com/photos/xWJ5bjvyrv4) | Unsplash License |
+| `img/ks-cart.jpg` | Street food cart with sempolan skewers | Ravigopal Kesari | [Unsplash](https://unsplash.com/photos/_gCpCx_DBVw) | Unsplash License |
+| `img/ks-fry.jpg` | Street food vendor with snacks | Joyanto Joy | [Unsplash](https://unsplash.com/photos/UpvqupPhPeY) | Unsplash License |
+| `img/ks-grains.jpg` | Colorful bags of grains and legumes at a market | Haydn | [Unsplash](https://unsplash.com/photos/xiV6ld82kI0) | Unsplash License |
+| `img/ks-spices.jpg` | People browsing spices in market | Kate Trysh | [Unsplash](https://unsplash.com/photos/NUwWrxKpcB4) | Unsplash License |
+| `img/ks-street.jpg` | People at busy street market | Mahmoud Diab | [Unsplash](https://unsplash.com/photos/mwbpKRVsYuE) | Unsplash License |
+| `img/ks-taameya.jpg` | Falafel bowl with pickles and spices | Chez Le Libanais | [Unsplash](https://unsplash.com/photos/9oepWGu1bSQ) | Unsplash License |
+| **متجر خيط — store (بقية الصور)** | | | | |
+| `img/hoodie-grey.jpg` | — | مش مسجل | Unsplash — رابط الصورة مش مسجل | Unsplash License |
+| `img/knit-stack.jpg` | — | مش مسجل | Unsplash — رابط الصورة مش مسجل | Unsplash License |
+| `img/tee-white.jpg` | — | مش مسجل | Unsplash — رابط الصورة مش مسجل | Unsplash License |
+| `img/bb-hero-800.jpg` | Same photo as bb-hero.jpg, resized to 800px | Nathon Oski | [Unsplash](https://unsplash.com/photos/black-leather-barber-chair-near-brown-brick-wall-EW_rqoSdDes) | Unsplash License |
+| `img/gz-hero-800.jpg` | Same photo as gz-hero.jpg, resized to 800px | Samuel Girven | [Unsplash](https://unsplash.com/photos/gym-with-weightlifting-equipment-fqMu99l8sqo) | Unsplash License |
+
 ## ملاحظات
+
+- صور **كشري البلد** (`img/ks-*.jpg`) سايبينها هنا لأن صفحة العرض `/for/sovrano-restaurant-cafe/` لسه بتستخدمها. لو الصفحة دي اتغيّرت، الصور والإسناد بتاعها يتشالوا مع بعض.
+- صور الكافيه مصدرين مختلفين: `c-*.jpg` من Wikimedia Commons بتراخيص CC (الإسناد مطلوب)، و`cf-*.jpg` من Unsplash. المصوّر مش مسجل لصور Unsplash لأن بيانات البحث الأصلية ضاعت مع إعادة بناء مساحة العمل، والرابط هو اللي متسجل.
 
 - أرقام التليفون والعناوين في صفحات المتجر والجيم والباربر **وهمية للعرض** (0111 234 5678) وبتتغيّر برقم المحل الحقيقي قبل التسليم.
 - كل صفحة صفحة واحدة كاملة (HTML + CSS داخلي، بدون فريموورك وبدون خطوة build).
