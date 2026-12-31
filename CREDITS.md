@@ -8,19 +8,36 @@
 
 | الملف | الصورة | المصوّر | المصدر | الترخيص |
 |---|---|---|---|---|
-| **كشري البلد — koshary** | | | | |
-| `img/ks-bowls.jpg` | Mezze platter with hummus and dips | Filipp Romanovski | [Unsplash](https://unsplash.com/photos/brown-and-blue-ceramic-bowl-GdLWD8eWFhI) | Unsplash License |
-| `img/ks-bread.jpg` | Hands cooking flatbread on a large griddle | Zoshua Colah | [Unsplash](https://unsplash.com/photos/hands-cooking-flatbread-on-a-large-griddle-xWJ5bjvyrv4) | Unsplash License |
-| `img/ks-cart.jpg` | Street food cart with sempolan skewers | Ravigopal Kesari | [Unsplash](https://unsplash.com/photos/a-street-vendor-selling-waffles-on-the-side-of-the-road-_gCpCx_DBVw) | Unsplash License |
-| `img/ks-falafel.jpg` | Kibbeh appetizer with tomato and lemon | Chez Le Libanais | [Unsplash](https://unsplash.com/photos/kibbeh-appetizer-with-tomato-and-lemon-Go_BsrnVId4) | Unsplash License |
-| `img/ks-fry.jpg` | Street food vendor with snacks | Joyanto Joy | [Unsplash](https://unsplash.com/photos/woman-in-blue-and-white-stripe-shirt-holding-red-plastic-tray-with-strawberries-UpvqupPhPeY) | Unsplash License |
-| `img/ks-grains.jpg` | Colorful bags of grains and legumes at a market | Haydn | [Unsplash](https://unsplash.com/photos/colorful-bags-of-grains-and-legumes-at-a-market-xiV6ld82kI0) | Unsplash License |
-| `img/ks-hero.jpg` | A hand holding a bowl of pasta and chickpeas | حامد طه | [Unsplash](https://unsplash.com/photos/a-hand-holding-a-bowl-of-pasta-and-chickpeas-9Tz8JEXfNQU) | Unsplash License |
-| `img/ks-koshary.jpg` | A bowl of pasta topped with sauce and crispy onions | حامد طه | [Unsplash](https://unsplash.com/photos/a-bowl-of-pasta-topped-with-sauce-and-crispy-onions-v6iwEmqTYFI) | Unsplash License |
-| `img/ks-small.jpg` | Bowl of koshary with chickpeas and pasta | حامد طه | [Unsplash](https://unsplash.com/photos/bowl-of-koshary-with-chickpeas-and-pasta-oUMvXtQ_wps) | Unsplash License |
-| `img/ks-spices.jpg` | People browsing spices in market | Kate Trysh | [Unsplash](https://unsplash.com/photos/a-woman-standing-in-front-of-a-food-stand-NUwWrxKpcB4) | Unsplash License |
-| `img/ks-street.jpg` | People at busy street market | Mahmoud Diab | [Unsplash](https://unsplash.com/photos/people-sitting-on-chair-eating-on-restaurant-during-daytime-mwbpKRVsYuE) | Unsplash License |
-| `img/ks-taameya.jpg` | Falafel bowl with pickles and spices | Chez Le Libanais | [Unsplash](https://unsplash.com/photos/falafel-bowl-with-pickles-and-spices-9oepWGu1bSQ) | Unsplash License |
+| **خيط — store** | | | | |
+| `img/tee-plain-white.jpg` | تيشيرت قطن أبيض | Haryo Setyadi | [Unsplash](https://images.unsplash.com/photo-1581655353564-df123a1eb820) | Unsplash License |
+| `img/tee-black.jpg` | تيشيرت أسود أوفرسايز | black crew neck t-shirt | [Unsplash](https://unsplash.com/photos/black-crew-neck-t-shirt-Wr0TpKqf26s) | Unsplash License |
+| `img/tee-model.jpg` | تيشيرت بيج بيسيك | man wearing white crew-neck t-shirts | [Unsplash](https://unsplash.com/photos/man-wearing-white-crew-neck-t-shirts-WWesmHEgXDs) | Unsplash License |
+| `img/hoodie-grey-back.jpg` | هودي رمادي | Jannes Jacobs | [Unsplash](https://images.unsplash.com/photo-1556821840-3a63f95609a7) | Unsplash License |
+| `img/hoodie-white-flat.jpg` | هودي أبيض | Mediamodifier | [Unsplash](https://images.unsplash.com/photo-1620799140188-3b2a02fd9a77) | Unsplash License |
+| `img/hoodie-black-back.jpg` | هودي أسود | Unsplash contributor | [Unsplash](https://images.unsplash.com/photo-1512400930990-e0bc0bd809df) | Unsplash License |
+| `img/hoodie-grey-cap.jpg` | هودي رمادي بقبعة | rico cori | [Unsplash](https://images.unsplash.com/photo-1542406775-ade58c52d2e4) | Unsplash License |
+| `img/hoodie-tan.jpg` | هودي بيج | Unsplash contributor | [Unsplash](https://images.unsplash.com/photo-1578768079052-aa76e52ff62e) | Unsplash License |
+| `img/jacket-denim.jpg` | جاكيت دنيم | Denim jacket hanging on a wall with tags | [Unsplash](https://unsplash.com/photos/denim-jacket-hanging-on-a-wall-with-tags-i4dlk9dYWKc) | Unsplash License |
+| `img/jacket-washed.jpg` | جاكيت دنيم مغسول | blue washed jacket hanging on white door | [Unsplash](https://unsplash.com/photos/blue-washed-jacket-hanging-on-white-door-_BDBEP0ePQc) | Unsplash License |
+| `img/jacket-denim2.jpg` | جاكيت دنيم أزرق | blue denim button up jacket | [Unsplash](https://unsplash.com/photos/blue-denim-button-up-jacket-QRN47la37gw) | Unsplash License |
+| `img/jacket-bomber.jpg` | جاكيت بومبر بني | — | [Unsplash](https://unsplash.com/photos/brown-bomber-jacket-on-hanger-Fg15LdqpWrs) | Unsplash License |
+| `img/jacket-green.jpg` | جاكيت أخضر | — | [Unsplash](https://unsplash.com/photos/man-in-green-jacket-standing-near-white-wall-9wM5SCjhsOM) | Unsplash License |
+| `img/jacket-zip.jpg` | جاكيت رياضي بسحاب | blue zip up hoodie jacket | [Unsplash](https://unsplash.com/photos/blue-zip-up-hoodie-jacket-TcRaVI3LXds) | Unsplash License |
+| `img/pants-jeans.jpg` | بنطلون جينز مستقيم | Jason Hawke 🇨🇦 | [Unsplash](https://unsplash.com/photos/three-pairs-of-jeans-are-lined-up-on-a-white-surface-LK5Ud5yRuz4) | Unsplash License |
+| `img/jeans-black.jpg` | بنطلون جينز غامق | 5theway vietnam | [Unsplash](https://images.unsplash.com/photo-1516271099866-de31ba93ee4b) | Unsplash License |
+| `img/trousers-beige.jpg` | بنطلون قماش بيج | Gabrielle Henderson | [Unsplash](https://images.unsplash.com/photo-1632282005753-29f80ed13c93) | Unsplash License |
+| `img/bag-eco.jpg` | شنطة إيكو بيج | beige eco bag | [Unsplash](https://unsplash.com/photos/beige-eco-bag-1Pgq9ZpIatI) | Unsplash License |
+| `img/bag-tote.jpg` | شنطة جلد أسود | black leather tote bag | [Unsplash](https://unsplash.com/photos/black-leather-tote-bag-TK-rrTgYqzo) | Unsplash License |
+| `img/bag-white.jpg` | توت باق قطن | white reusable bag on gray surface | [Unsplash](https://unsplash.com/photos/white-reusable-bag-on-gray-surface-smTDI-z1rlY) | Unsplash License |
+| `img/cap-white-mesh.jpg` | كاب أبيض | Mediamodifier | [Unsplash](https://images.unsplash.com/photo-1588850561407-ed78c282e89b) | Unsplash License |
+| `img/cap-grey.jpg` | كاب رمادي | gray baseball cap on white surface | [Unsplash](https://unsplash.com/photos/gray-baseball-cap-on-white-surface-2loKxdi6Hmo) | Unsplash License |
+| `img/sunnies-ray.jpg` | نظارة شمس سوداء | — | [Unsplash](https://unsplash.com/photos/shallow-focus-photo-of-black-ray-ban-wayfarer-sunglasses-K62u25Jk6vo) | Unsplash License |
+| `img/sunnies-black.jpg` | نظارة شمس إطار أسود | black framed sunglasses on white surface | [Unsplash](https://unsplash.com/photos/black-framed-sunglasses-on-white-surface-lSl94SZHRgA) | Unsplash License |
+| `img/beanie-trio.jpg` | بيني صوف | Fábio Alves | [Unsplash](https://images.unsplash.com/photo-1576871337632-b9aef4c17ab9) | Unsplash License |
+| `img/beanie-green.jpg` | بيني مضلع أخضر | Jordan Whitfield | [Unsplash](https://images.unsplash.com/photo-1510598969022-c4c6c5d05769) | Unsplash License |
+| `img/tracksuit-set.jpg` | طقم سويت شيرت | omar rezkallah | [Unsplash](https://images.unsplash.com/photo-1511107426995-9f2a136ea788) | Unsplash License |
+| `img/knit-stack2.jpg` | بلوفر تريكو | Unsplash contributor | [Unsplash](https://images.unsplash.com/photo-1610973310510-82f514ea1986) | Unsplash License |
+
 | **باور زون جيم — gym** | | | | |
 | `img/gz-class.jpg` | Modern gym with black walls and lights | Jinish Shah | [Unsplash](https://unsplash.com/photos/a-gym-filled-with-lots-of-exercise-equipment-GNWUPn44-eg) | Unsplash License |
 | `img/gz-deadlift.jpg` | Person lifting barbell on gym floor | Victor Freitas | [Unsplash](https://unsplash.com/photos/person-about-to-lift-the-barbel-WvDYdXDzkhs) | Unsplash License |
@@ -46,7 +63,7 @@
 
 ## ملاحظات
 
-- أرقام التليفون والعناوين في الصفحات الثلاثة **وهمية للعرض** (0111 234 5678) وبتتغيّر برقم المحل الحقيقي قبل التسليم.
+- أرقام التليفون والعناوين في صفحات المتجر والجيم والباربر **وهمية للعرض** (0111 234 5678) وبتتغيّر برقم المحل الحقيقي قبل التسليم.
 - كل صفحة صفحة واحدة كاملة (HTML + CSS داخلي، بدون فريموورك وبدون خطوة build).
 - خط Cairo محمّل من داخل الموقع (`assets/fonts/`) مش من Google Fonts، أسرع ومستقل.
 - الخريطة Google Maps embed، والتقييمات نصوص تجريبية على لسان عملاء وهميين — مش تقييمات حقيقية.
