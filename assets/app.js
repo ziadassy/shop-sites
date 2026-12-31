@@ -391,12 +391,35 @@
     return "https://wa.me/" + number + "?text=" + encodeURIComponent(text);
   }
 
+  function buildResultCard() {
+    var form = $("#contact-form") || $("#booking-form") || $("#checkout-form");
+    var host = form ? form.parentNode : document.body;
+    var card = document.createElement("div");
+    card.className = "form-card mt-3";
+    card.id = "result-card";
+    card.hidden = true;
+    var h = document.createElement("h3");
+    h.textContent = "الرسالة جاهزة";
+    var p = document.createElement("p");
+    p.className = "muted mt-1";
+    p.textContent = "دي الرسالة اللي هتقولها للمحل. اضغط الزرار تحت وكلّمنا، أو انسخها وابعتها.";
+    var pre = document.createElement("pre");
+    pre.id = "result-text";
+    pre.style.cssText = "white-space:pre-wrap;background:var(--surface-2);border:1px solid var(--line);border-radius:12px;padding:14px;font-family:inherit;font-size:.88rem;margin:14px 0";
+    var send = document.createElement("a");
+    send.id = "result-send";
+    send.className = "btn btn-ghost btn-block";
+    send.href = "#";
+    card.appendChild(h); card.appendChild(p); card.appendChild(pre); card.appendChild(send);
+    if (form && form.nextSibling) { host.insertBefore(card, form.nextSibling); }
+    else { host.appendChild(card); }
+    return card;
+  }
+
   function showResult(text, note) {
     var card = $("#result-card"), pre = $("#result-text"), send = $("#result-send");
-    if (!card || !pre || !send) {
-      if (CFG.wa) { window.open(waLink(text), "_blank", "noopener"); }
-      return;
-    }
+    if ((!card || !pre || !send) && CFG.wa) { window.open(waLink(text), "_blank", "noopener"); return; }
+    if (!card || !pre || !send) { card = buildResultCard(); pre = $("#result-text"); send = $("#result-send"); }
     pre.textContent = text;
     if (CFG.wa) {
       send.href = waLink(text);
