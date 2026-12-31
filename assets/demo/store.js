@@ -84,6 +84,7 @@ document.addEventListener('DOMContentLoaded',function(){
 document.addEventListener('DOMContentLoaded',function(){
   var co=document.getElementById('co');
   if(co){
+    window.__khyatFormAt=Date.now();
     var sum=document.getElementById('cosum');
     function paint(){
       var c=readCart(),sub=c.reduce(function(s,i){return s+i.price*i.q;},0);
@@ -115,6 +116,14 @@ document.addEventListener('DOMContentLoaded',function(){
       var total=sub+ship;
       var hp=co.elements.hp?co.elements.hp.value:'';
       if(hp){err.textContent='مشكلة في الطلب.';return;}
+      var opened=window.__khyatFormAt||Date.now();
+      if(Date.now()-opened<2500){err.textContent='استنى لحظة وجرّب تاني.';return;}
+      if(window.__khyatSending){return;}
+      if(window.KHYAT_TURNSTILE_KEY){
+        var tk=document.querySelector('[name="cf-turnstile-response"]');
+        if(!tk||!tk.value){err.textContent='لازم تأكد إنك مش روبوت الأول.';return;}
+      }
+      window.__khyatSending=true;
       var d=new Date();
       var ref='KHY-'+String(d.getFullYear()).slice(2)+String(d.getMonth()+1).padStart(2,'0')+String(d.getDate()).padStart(2,'0')+'-'+String(Math.floor(Math.random()*9000)+1000);
       var SUPA='https://itovzyikmqnymswrqfij.supabase.co';
@@ -143,6 +152,7 @@ document.addEventListener('DOMContentLoaded',function(){
         });
       });}).then(function(res){
         try{var all=JSON.parse(localStorage.getItem('khyat-orders')||'[]');all.unshift({id:ref,at:d.toISOString(),name:name,phone:phone,ful:ful,address:addr,pay:'cash',items:c,total:total,status:'new'});localStorage.setItem('khyat-orders',JSON.stringify(all));}catch(e){}
+        window.__khyatSending=false;
         writeCart([]);
         co.innerHTML='<div class="summary"><h2 style="font-size:1.3rem">تم استلام طلبك</h2>'+
           '<p style="margin-top:10px">رقم الطلب <b>'+ref+'</b>. الطلب وصل للمحل، وهنكلمك على '+phone+' لتأكيده.</p>'+
@@ -151,6 +161,7 @@ document.addEventListener('DOMContentLoaded',function(){
         sum.innerHTML='';
         toast('تم استلام الطلب');
       }).catch(function(ex){
+        window.__khyatSending=false;
         err.textContent='مش قادر أسجّل الطلب دلوقتي. جرّب تاني أو كلّمنا. ('+(ex.message||'')+')';
         if(btn){btn.disabled=false;btn.textContent='تأكيد الطلب';}
       });
