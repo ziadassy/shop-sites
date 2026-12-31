@@ -35,6 +35,8 @@ input,select{font:inherit;padding:11px 12px;border:1px solid var(--line);border-
 .acts{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap}
 .err{color:var(--sale);font-size:.85rem;margin-top:8px}
 .hide{display:none}
+.warn{margin-top:10px;background:#fbe3de;color:#7a1f10;border:1px solid #e7b3a7;border-radius:8px;padding:9px 11px;font-size:.85rem;font-weight:700}
+[data-theme="dark"] .warn{background:#3a1710;color:#f3a795;border-color:#5a2a20}
 </style>
 </head>
 <body>
@@ -74,6 +76,7 @@ input,select{font:inherit;padding:11px 12px;border:1px solid var(--line);border-
 var URLB='https://itovzyikmqnymswrqfij.supabase.co';
 var KEY='eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Iml0b3Z6eWlrbXFueW1zd3JxZmlqIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTg2NTQ0NjksImV4cCI6MjExNDIzMDQ2OX0.uJWl2I6AwcVbLR2C_b10pO0IMlSgLE9wccQNwE7B50U';
 var T=localStorage.getItem('khyat-admin-token')||'';
+var CAT={};
 var EMAIL=localStorage.getItem('khyat-admin-email')||'';
 function h(extra){var o={apikey:KEY,'Content-Type':'application/json'};if(T)o.Authorization='Bearer '+T;for(var k in extra)o[k]=extra[k];return o;}
 function money(v){return (Number(v)||0).toLocaleString('en-US')+' ج.م';}
@@ -98,8 +101,30 @@ document.getElementById('login').addEventListener('submit',function(e){
 document.getElementById('logout').addEventListener('click',function(){T='';localStorage.removeItem('khyat-admin-token');show();});
 document.getElementById('refresh').addEventListener('click',load);
 
+function loadCat(){
+  return fetch(URLB+'/rest/v1/products?select=id,price,name&hidden=eq.false',{headers:h({})})
+    .then(function(r){return r.ok?r.json():[];})
+    .then(function(list){(list||[]).forEach(function(p){CAT[p.id]=p;});})
+    .catch(function(){});
+}
+function check(o){
+  var items=o.order_items||[]; var expected=0, unknown=false;
+  items.forEach(function(i){
+    var p=i.product_id?CAT[i.product_id]:null;
+    if(!p){unknown=true;return;}
+    expected += Number(p.price)*i.qty;
+  });
+  if(unknown) return {state:'unknown',expected:null};
+  var sub=expected;
+  var ship=(o.fulfilment==='pickup'||sub>=1500)?0:60;
+  expected+=ship;
+  var diff=Math.abs(expected-Number(o.total));
+  return {state: diff>0.5?'mismatch':'ok', expected:expected};
+}
+
 function load(){
   document.getElementById('oerr').textContent='';
+  loadCat().then(function(){
   fetch(URLB+'/rest/v1/orders?select=*,order_items(*)&order=created_at.desc&limit=50',{headers:h({})})
    .then(function(r){return r.json().then(function(j){return {ok:r.ok,j:j};});})
    .then(function(res){
@@ -108,19 +133,24 @@ function load(){
      document.getElementById('count').textContent=rows.length+' طلب';
      document.getElementById('orders').innerHTML=rows.map(function(o){
        var items=(o.order_items||[]).map(function(i){return '<li>'+esc(i.name)+' · '+esc(i.size||'-')+' × '+i.qty+' — '+money(i.price*i.qty)+'</li>';}).join('');
+       var chk=check(o);
+       var flag='';
+       if(chk.state==='mismatch'){flag='<div class="warn">إجمالي الطلب مش مطابق لأسعار الكتالوج. المتوقع '+money(chk.expected)+' والمخزّن '+money(o.total)+'.</div>';}
+       else if(chk.state==='unknown'){flag='<div class="meta" style="font-size:.78rem;margin-top:6px">مقدرناش نطابق السعر مع الكتالوج (منتج مش موجود).</div>';}
        var acts='';
        if(o.status==='new'){acts='<button class="btn sm" data-act="confirmed" data-id="'+o.id+'">تأكيد</button><button class="btn ghost sm" data-act="rejected" data-id="'+o.id+'">رفض</button>';}
        else if(o.status==='confirmed'){acts='<button class="btn sm" data-act="done" data-id="'+o.id+'">تم التسليم</button>';}
        return '<div class="ord"><header><div><span class="ref">'+esc(o.ref)+'</span> <span class="st '+esc(o.status)+'">'+statusLabel(o.status)+'</span></div><div class="meta">'+new Date(o.created_at).toLocaleString('ar-EG')+'</div></header>'
         +'<div class="meta">'+esc(o.customer_name)+' · '+esc(o.customer_phone)+' · '+(o.fulfilment==='delivery'?'توصيل':'استلام')+(o.address?' · '+esc(o.address):'')+'</div>'
         +'<ul>'+items+'</ul>'
-        +'<div style="margin-top:8px;font-weight:900">'+money(o.total)+'</div>'
+        +'<div style="margin-top:8px;font-weight:900">'+money(o.total)+'</div>'+flag
         +(acts?'<div class="acts">'+acts+'</div>':'')+'</div>';
      }).join('')||'<p class="muted" style="margin-top:12px">مفيش طلبات لسه.</p>';
      Array.prototype.forEach.call(document.querySelectorAll('[data-act]'),function(b){
        b.addEventListener('click',function(){setStatus(b.getAttribute('data-id'),b.getAttribute('data-act'));});
      });
    }).catch(function(){document.getElementById('oerr').textContent='مشكلة في الاتصال';});
+  });
 }
 
 function setStatus(id,st){
