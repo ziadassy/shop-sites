@@ -383,7 +383,7 @@
     });
   });
 
-  /* ---------- forms -> WhatsApp ---------- */
+  /* ---------- forms -> WhatsApp (or phone when the site has no wa number) ---------- */
   function digits(s) { return String(s || "").replace(/[^\d+]/g, ""); }
 
   function waLink(text) {
@@ -393,12 +393,37 @@
 
   function showResult(text, note) {
     var card = $("#result-card"), pre = $("#result-text"), send = $("#result-send");
-    if (!card || !pre || !send) { window.open(waLink(text), "_blank", "noopener"); return; }
+    if (!card || !pre || !send) {
+      if (CFG.wa) { window.open(waLink(text), "_blank", "noopener"); }
+      return;
+    }
     pre.textContent = text;
-    send.href = waLink(text);
+    if (CFG.wa) {
+      send.href = waLink(text);
+      send.textContent = "ابعت الرسالة";
+    } else {
+      send.href = "tel:" + (CFG.tel || "");
+      send.textContent = "اتصل بينا";
+      if (!$("#result-copy")) {
+        var cp = document.createElement("button");
+        cp.type = "button";
+        cp.id = "result-copy";
+        cp.className = "btn btn-ghost btn-sm mt-1";
+        cp.textContent = "انسخ الرسالة";
+        cp.addEventListener("click", function () {
+          try { navigator.clipboard.writeText(text); toast("اتنسخت — الصقها في أي رسالة"); }
+          catch (e) { toast("مش قادر أنسخ — علّم على النص وانسخه"); }
+        });
+        send.parentNode.insertBefore(cp, send.nextSibling);
+      }
+    }
     card.hidden = false;
-    if (card.scrollIntoView) card.scrollIntoView({ behavior: "smooth", block: "start" });
-    toast(note || "جاهز — اضغط واتساب وابعته");
+    if (card.scrollIntoView) { card.scrollIntoView({ behavior: "smooth", block: "start" }); }
+    toast(note || readyNote());
+  }
+
+  function readyNote() {
+    return CFG.wa ? "جاهز — اضغط واتساب وابعته" : "جاهز — اتصل بينا وقوله";
   }
 
   function fieldError(field, msg) {
@@ -456,7 +481,7 @@
         address: addr ? addr.value.trim().slice(0, 200) : "",
         note: note ? note.value.trim().slice(0, 300) : ""
       });
-      showResult(msg, "الطلب جاهز — اضغط واتساب وابعته");
+      showResult(msg, CFG.wa ? "الطلب جاهز — اضغط واتساب وابعته" : "الطلب جاهز — اتصل بينا وقوله");
     });
   }
 
@@ -482,7 +507,7 @@
         "الاسم: " + name.value.trim().slice(0, 80),
         "الموبايل: " + digits(phone.value).slice(0, 20)
       ].join("\n");
-      showResult(msg, "الحجز جاهز — اضغط واتساب وابعته");
+      showResult(msg, CFG.wa ? "الحجز جاهز — اضغط واتساب وابعته" : "الحجز جاهز — اتصل بينا وقوله");
     });
   }
 
@@ -503,7 +528,7 @@
         "الموبايل: " + digits(phone.value).slice(0, 20),
         "الرسالة: " + msgEl.value.trim().slice(0, 500)
       ].join("\n");
-      showResult(text, "الرسالة جاهزة — اضغط واتساب وابعتها");
+      showResult(text, CFG.wa ? "الرسالة جاهزة — اضغط واتساب وابعتها" : "الرسالة جاهزة — اتصل بينا وقولها");
     });
   }
 
