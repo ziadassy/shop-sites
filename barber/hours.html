@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="ar" dir="rtl">
+<html lang="ar" dir="rtl" data-theme-key="ostaa">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -18,6 +18,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../assets/base.css">
 <link rel="stylesheet" href="theme.css">
+<script src="../assets/theme.js"></script>
 </head>
 <body data-open-from="11" data-open-to="23">
 <a class="skip" href="#main">تخطى للمحتوى</a>
@@ -31,6 +32,7 @@
       <ul><li><a href="index.html">الرئيسية</a></li><li><a href="services.html">الخدمات</a></li><li><a href="booking.html">احجز ميعاد</a></li><li><a href="about.html">عن الصالون</a></li><li><a href="gallery.html">الصور</a></li><li><a href="reviews.html">التقييمات</a></li><li><a href="contact.html">تواصل</a></li></ul>
     </nav>
     <div class="head-actions">
+      <button class="themebtn" id="theme" type="button" data-theme-toggle aria-pressed="false" aria-label="الوضع الليلي"><span class="ic" aria-hidden="true"><svg class="moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.9A8.6 8.6 0 1 1 11.1 3a7 7 0 0 0 9.9 9.9z"/></svg><svg class="sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.4v2.2M12 19.4v2.2M2.4 12h2.2M19.4 12h2.2M5.2 5.2l1.6 1.6M17.2 17.2l1.6 1.6M18.8 5.2l-1.6 1.6M6.8 17.2l-1.6 1.6"/></svg></span></button>
       
       <button class="hamburger" type="button" aria-label="افتح القائمة" aria-expanded="false"><span></span></button>
     </div>
@@ -71,7 +73,7 @@
   <path d="M300 132c-14 0-24 10-24 23 0 17 24 39 24 39s24-22 24-39c0-13-10-23-24-23z" fill="#b32b22"/>
   <circle cx="300" cy="155" r="8" fill="#fff"/>
 </svg></div>
-        <div class="notice mt-2"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h10v9H3z"/><path d="M13 10h4l4 3.5V16h-8z"/><circle cx="7" cy="18" r="1.8"/><circle cx="17" cy="18" r="1.8"/></svg></span><div>الحجز أونلاين بيمنع الانتظار — أي تغيير في المواعيد بنعلنه على واتساب.</div></div>
+        <div class="notice mt-2"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h10v9H3z"/><path d="M13 10h4l4 3.5V16h-8z"/><circle cx="7" cy="18" r="1.8"/><circle cx="17" cy="18" r="1.8"/></svg></span><div>الحجز أونلاين بيمنع الانتظار — أي تغيير في المواعيد بنعلنه على صفحة المواعيد.</div></div>
       </div>
     </div>
   </div>
@@ -99,8 +101,8 @@
       </div>
       <div>
         <h4>اطلب / كلّمنا</h4>
-        <p>أي استفسار أو طلب، كلّمنا على واتساب وبنرد في دقايق.</p>
-        <a class="btn btn-wa btn-sm mt-1" href="https://wa.me/201222345678" target="_blank" rel="noopener noreferrer"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20 11.8A7.9 7.9 0 0 1 7.4 19L3 20l1.1-4.2A7.9 7.9 0 1 1 20 11.8z"/><path d="M8.6 9.1c.4-.9.8-.9 1.2-.9.6 0 .8.3 1 1 .2.7-.4 1.1-.2 1.5.4.8 1.6 2 2.6 2.3.4.1.7-.5 1.3-.3.6.2 1.2.6 1.2 1 0 .6-1 1.6-2.3 1.4-2.4-.4-4.8-2.9-5.2-4.6-.1-.6.1-1.1.4-1.4z"/></svg></span> واتساب</a>
+        <p>أي استفسار أو طلب، كلّمنا على التليفون وبنرد في دقايق.</p>
+        <a class="btn btn-wa btn-sm mt-1" href="tel:+201222345678"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.24 11.4 11.4 0 0 0 3.6.58 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1 11.4 11.4 0 0 0 .58 3.6 1 1 0 0 1-.24 1z"/></svg></span>اتصل بينا</a>
       </div>
     </div>
     <div class="foot-bottom">
